@@ -1,0 +1,496 @@
+ANS.1.
+#include <stdio.h>
+
+
+int Even();
+
+int main() {
+    
+    if (Even()) {
+        printf("The number is even.\n");
+    } else {
+        printf("The number is odd.\n");
+    }
+
+    return 0;
+}
+
+
+int Even() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    
+    return num % 2 == 0;
+}
+=================================================
+ANS.2.
+#include<stdio.h>
+int voter();
+int main(){
+    
+    if(voter()>=18){
+        printf("elgible for vote ");
+    }else{
+        printf("not elgible for vite");
+    }
+   
+    return 0;
+}
+int voter(){
+    int age;
+    printf("enter the value of age");
+    scanf("%d",&age);
+    
+    return age;
+    
+}
+===============================================
+ANS.3.
+#include<stdio.h>
+int marksheet();
+int main(){
+    int a = marksheet();
+    if(a>=90){
+        printf("ist divison");
+    }else if(a>=60  && a <=90){
+        printf("second divison");
+    }else if(a>=50  && a <=60){
+        printf("third divison");
+    }else if(a<50){
+        printf("fail");
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+}
+int marksheet(){
+    int marks;
+    printf("enter the value of makrs");
+    scanf("%d",&marks);
+   
+    
+    
+    return marks;
+
+    
+}
+====================================================
+ANS.4.
+#include<stdio.h>
+char gender();
+int main(){
+   
+   char a = gender();
+    if(a=='f'){
+        printf("female");
+    }else if(a == 'm'){
+        printf("male");
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+}
+char gender(){
+    char genderr;
+    printf("enter the value of genderr");
+    scanf("%c",&genderr);
+   
+   
+ return genderr;
+    
+}
+======================================================
+ANS.5.
+#include<stdio.h>
+int ele_city();
+int main(){
+        
+    
+        
+       printf("%d" , ele_city());
+    
+    return 0;
+}
+int ele_city(){
+    int a ,amount;
+        char owner;
+        
+        printf("enter the owner name" );
+        scanf("%c" ,&owner);
+    
+        printf("enter electric unit");
+        scanf("%d" , &a);
+     int total_pay_amount ,discount ;
+     int price =10;
+     amount = a*price;
+    
+        if(a>=1 && a <=10){
+            discount = 10;
+            total_pay_amount = amount *(100-discount)/100;
+
+        }else if(a <10 && a>=20){
+            discount = 15;
+            total_pay_amount = amount *(100-discount)/100;
+        }else if(a <20 && a >=30){
+            discount = 30;
+            total_pay_amount = amount*(100-discount)/100;
+        }else if(a <=50){
+            discount =50;
+            total_pay_amount = amount *(100-discount)/100;
+        }else{
+            printf("input aur not matched");
+        }
+     
+        printf(" unit %d\n  amount %i\n discount %i\n total_pay_amount %i\n "  ,a ,amount ,discount ,total_pay_amount);
+
+    return total_pay_amount;
+}
+========================================================
+ANS.6.
+#include<stdio.h>
+int sala_ry();
+int main(){
+    
+    int salary = 50000;
+    
+    int a =sala_ry();
+     if(a == 1){
+        salary = 50000;
+    }else if(a > 2 && a < 5){
+        salary = salary *0.95;
+    }else if(a >= 5 && a <14){
+        salary = salary *0.90;
+    }else if(a == 15){
+        salary = salary *0.50;
+    }else{
+        printf("input is not matched");
+    }
+    printf("\nSalary Details\n");
+    printf("Name: ajay\n");
+    printf("Address: kota\n");
+    printf("Bank Details: 58746921\n");
+    printf("Base Salary:%d\n ", salary);
+    printf("Holidays Taken: %d\n", a);
+    
+  
+    
+    return 0;
+}
+int sala_ry(){
+     int holidays;
+    
+    
+    printf("enter holidays ");
+    scanf("%d" ,&holidays);
+    return holidays;
+}
+==============================================================
+ANS.7.
+#include<stdio.h>
+int max_number();
+
+int main(){
+    
+    
+    
+    
+    
+   printf("%d" , max_number());
+  
+    
+    return 0;
+}
+int max_number(){
+    int a ,b ,c;
+    printf("enter the number value");
+    scanf(" %i %i %i" ,&a ,&b ,&c);
+    
+    
+    if(a>b){
+        if(a>c){
+            return a;
+        }else{
+            return c;
+        }
+    }else{
+        if(b>c){
+           return b;
+        }else{
+            return c;
+        }
+        
+    }
+    
+}
+==========================================================
+ANS.8.
+#include<stdio.h>
+char vowel_constant();
+int main(){
+    
+   char a = vowel_constant();
+      
+    if(a == 'a' || a == 'e' || a == 'i' || a == 'o'|| a == 'u'){
+        printf("vowel");
+    }else{
+        printf("constant");
+    }
+    
+    return 0;
+}
+char vowel_constant(){
+    char ch;
+    printf("enter the charecter");
+    scanf(" %c" ,&ch);
+    return ch;
+    
+}
+
+===========================================================
+ANS.9.
+#include<stdio.h>
+
+int add();
+int subt();
+int divide();
+int multi();
+int main(){
+    int num1 ,num2 ;
+    printf("enter the two  number ");
+    scanf("%d%d" ,&num1 ,&num2);
+    int opertion;
+    printf("enter the opertaion which are you tow perfromf + /-*for + press 1\n for multi press 2\n for sub press 3\n  for multi \n");
+    scanf("%d" ,&opertion);
+    if(opertion == 1){
+       printf("%d", add());
+    }else if(opertion == 2){
+       printf("%d", multi());
+    }else if(opertion == 3){
+        printf("%d" ,subt());
+    }else if(opertion == 4){
+        printf("%d" ,divide());
+    }else{
+        printf("input is not matched");
+    }
+    
+    return 0;
+}
+int add( ){
+    int sum ,num1 ,num2;
+    sum = num1+num2;
+    return sum;
+}
+int subt(){
+    int sub ,num1 ,num2;
+    sub = num1-num2;
+    return sub;
+}
+
+int multi( ){
+    int multi ,num1 ,num2;
+    multi = num1*num2;
+    return multi;
+}
+
+int divide(){
+    int divide ,num1 ,num2;
+    divide = num1/num2;
+    return divide ;
+}
+==============================================================================
+ANS.10.
+#include<stdio.h>
+
+int arm_strong();
+int pand_lorme();
+int fact_roial();
+int fibo_nacchi();
+int neon();
+int reve_rse();
+int sum_of_digit();
+int count_of_digt();
+int main(){
+    char a;
+    printf("enter the operation which you want to");
+    scanf("%c" ,&a);
+    if(a == 'a'){
+                 
+                  arm_strong();
+    }else if(a == 'p'){
+               
+        pand_lorme();
+    }else if(a == 'f'){
+                 
+        fact_roial();
+    }else if(a == 'b'){
+                      
+                        fibo_nacchi();
+    }else if(a == 'n'){
+        
+        neon();
+        
+    }else if(a =='r'){
+       
+        reve_rse();
+    }else if(a == 's'){
+       
+        sum_of_digit();
+    } 
+    else if(a =='c'){
+        int num;
+        printf("enter the number");
+        scanf("%d" ,&num);
+        count_of_digt();
+        }
+        else {
+        printf("input is not matched");
+    }
+    
+    
+    
+    return 0;
+}
+ int arm_strong(){
+     int a, rem ;
+     int sum = 0;
+     printf("enter the number");
+     scanf("%d" ,&a);
+     
+     int temp = a;
+     
+     while(a>0){
+         rem = a%10;
+         sum =  sum +rem*rem*rem;
+         a = a/10;
+     }
+     if(sum == temp){
+         printf("the number is the armstrong");
+     }else{
+         printf("the number is not arm strong");
+     }
+ }
+ int pand_lorme(){
+      int a;
+                  printf("enter the numbe");
+                  scanf("%d" ,&a);
+     int  rem ;
+     int sum = 0;
+     
+     int temp = a;
+     while(a>0){
+         rem = a%10;
+         sum = sum*10 +rem;
+         a= a/10;
+     }
+     if(sum == temp){
+         printf("the number is paildrome number");
+     }else{
+         printf("the number is not pailrndrome");
+     }
+     
+ }
+ int fact_roial(){
+      int a;
+                  printf("enter the numbe");
+                  scanf("%d" ,&a);
+    
+     int fact = 1;
+     
+     for(int i =a; a>=1;a--){
+         fact = fact*a;
+     }
+     printf("this the factorial of this number %d" ,fact);
+     
+ }
+ 
+ int fibo_nacchi(){
+       int a;
+                        int b=0;
+                        int c =1;
+                        int d;
+                        printf("enter the number the for the find fibbo nachi serioes");
+                        scanf("%d" ,&a);
+                        printf("%d %d " ,b ,c);
+   
+     
+     while(a>0){
+     
+     d = b+c;
+     b= c;
+     c = d;
+     a--;
+     printf("%d " ,d);
+     
+ }
+ }
+ int neon(){
+     int a;
+        printf("enter the number ");
+        scanf("%d" ,&a);
+     int rem ,temp;
+     int sum = 0;
+     temp = a*a;
+     
+     while(temp>0){
+         rem = temp%10;
+         sum = sum +rem;
+         temp = temp/10;
+     }
+     if(sum == a){
+         printf("this is the neon number");
+         
+     }else{
+         printf("this is not neon number");
+     }
+ }
+ int reve_rse(){
+      int a;
+        printf("enter the number");
+        scanf("%d" ,&a);
+        
+     int rem ;
+     int sum = 0;
+    
+     int temp = a;
+     while(a>0){
+         rem = a%10;
+         sum = sum*10 +rem;
+         a = a/10;
+     }
+     printf("you reverse number is %d" ,sum);
+     
+ }
+ int sum_of_digit(){
+      int a;
+        printf("enter the number");
+        scanf("%d" , &a);
+     int  rem ;
+     int sum = 0;
+    
+     int temp = a;
+     while(a>0){
+         rem = a%10;
+         sum = sum +rem;
+         a = a/10;
+     }
+     printf("the sum of digit is %d" ,sum);
+     
+ }
+ int count_of_digt(){
+     int a;
+     printf("enter the number");
+     scanf("%d" ,&a);
+     int count =0;
+     
+     
+     while(a>0){
+        
+         a = a/10;
+         count++;
+     }
+     printf("the number of digit is %d" ,count);
+ }
+
+

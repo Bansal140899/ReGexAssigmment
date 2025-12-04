@@ -1,0 +1,52 @@
+#include<math.h>
+#include <stdio.h>
+
+int main()
+{
+    int num ,k ,rem ,sum;
+    printf("enter the two numbers");
+    scanf("%d%d" ,&num ,&k);
+    int count = 0;
+    int temp = num;
+    
+    int i =1;
+     while(num>0){
+         num = num/10;
+         count++;
+         
+     }
+     if(count>=k){
+         
+             int oper = pow(10 ,k);
+             rem = temp%oper;
+            //  printf("%d\n" ,rem);
+             temp = temp/oper;
+             sum  = rem*pow(10 ,count-k) + temp;
+             
+                printf("%d\n" ,sum); 
+         
+}else if(count<=k){
+    while(count<=k){
+        k = k%count;
+        int oper = pow(10 ,k);
+        rem = temp%oper;
+        //  printf("%d\n" ,rem);
+        temp = temp/oper;
+        sum  = rem*pow(10 ,count-k) + temp;
+             
+        printf("%d\n" ,sum);     
+         
+    }
+    
+
+}else if(k<0){
+    k = k+count;
+    int oper = pow(10 ,k);
+    rem = temp%oper;
+    temp = temp/oper;
+    sum  = rem*pow(10 ,count-k) + temp;
+}
+    printf("%d\n" ,sum); 
+
+    return 0;
+}

@@ -1,0 +1,667 @@
+ANS. 1.
+#include<stdio.h>
+
+int main(){
+    char ch;
+    printf("enter the charecter");
+    scanf(" %c" ,&ch);
+    if(ch == 'a'){
+        printf("apple");
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+
+ANS .2.
+#include<stdio.h>
+
+int main(){
+    char ch;
+    printf("enter the charecter");
+    scanf(" %c" ,&ch);
+    if(ch == 'b'){
+        printf("ball");
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.3.
+#include<stdio.h>
+
+int main(){
+    char a;
+    printf("enter the charecter");
+    scanf(" %c" ,&a);
+    if(a == 'a'){
+        int num1 ,num2 ,sum;
+        printf("enter the first and second  number");
+        scanf("%d%d" ,&num1 ,&num2);
+        sum = num1+num2;
+        printf("sum = %d ",sum);
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.4.
+include<stdio.h>
+
+int main(){
+    char a;
+    printf("enter the charecter");
+    scanf(" %c" ,&a);
+    if(a == 's'){
+        int num1 ,num2 , num3,num4 ,sub;
+        printf("enter the first and second  number third and forth number");
+        scanf("%d%d%d%d" ,&num1 ,&num2 ,&num3 ,&num4);
+        sub = num1-num2-num3-num4;
+        printf("sub = %d ",sub);
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.5.
+#include<stdio.h>
+
+int main(){
+    char a;
+    printf("enter the charecter");
+    scanf(" %c" ,&a);
+    if(a == 'm'){
+        int num1 ,num2 , num3 ,multi;
+        printf("enter the first and second  number third  number");
+        scanf("%d%d%d" ,&num1 ,&num2 ,&num3 );
+        multi = num1*num2*num3;
+        printf("multi = %d ",multi);
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.6.
+#include<stdio.h>
+
+int main(){
+    char a;
+    printf("enter the charecter");
+    scanf(" %c" ,&a);
+    if(a == 'd'){
+        int num1 ,num2 ,divide;
+        printf("enter the first and second  number");
+        scanf("%d%d" ,&num1 ,&num2);
+        divide = num1/num2;
+        printf("divide = %d ",divide);
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+ANS.7.
+#include<stdio.h>
+
+int main(){
+    char a;
+    printf("enter the charecter");
+    scanf(" %c" ,&a);
+    if(a == 's'){
+        int num1 ,num2 ;
+        printf("enter the first and second  number");
+        scanf("%d%d" ,&num1 ,&num2);
+        printf("%d the value of first number " ,num1);
+        printf("%d the value of second number " ,num2);
+        num1 =num1 +num2;
+        num2 =num1-num2;
+        num1 =num1- num2;
+        
+        printf("%d after swap the num1 value" ,num1 );
+        printf("%d after swap the num2 value" ,num2 );
+
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+ANS.8.
+#include<stdio.h>
+
+int main(){
+    char a;
+    printf("enter the charecter");
+    scanf(" %c" ,&a);
+    if(a == 's'){
+        int num1 ,num2 ,num3;
+        printf("enter the first and second  number");
+        scanf("%d%d" ,&num1 ,&num2);
+        printf("%d the value of first number " ,num1);
+        printf("%d the value of second number " ,num2);
+        num3 =num1;
+        num1 =num2;
+        num2 = num3;
+        
+        printf("%d after swap the num1 value" ,num1 );
+        printf("%d after swap the num2 value" ,num2 );
+
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.9.
+#include<stdio.h>
+
+int main(){
+    char ch;
+    printf("enter the charecter");
+    scanf(" %c" ,&ch);
+    if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o'|| ch == 'u'){
+        printf("vowel");
+    }else{
+        printf("constant");
+    }
+    return 0;
+    
+}
+
+ANS.10.
+#include<stdio.h>
+
+int main(){
+    char ch;
+    printf("enter the charecter");
+    scanf(" %c" ,&ch);
+    if(ch == 'q' || ch == 'w' || ch == 'e' || ch == 'r'|| ch == 't' || ch == 'y' || ch == 'u' || ch == 'i'|| ch == 'o' || ch== 'p'){
+        printf("this the upper line");
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.11.
+#include<stdio.h>
+
+int main(){
+    char ch;
+    printf("enter the charecter");
+    scanf(" %c" ,&ch);
+    if(ch == 'a' || ch == 's' || ch == 'd' || ch == 'f'|| ch == 'g' || ch == 'h' || ch == 'j' || ch == 'k'|| ch == 'l' ){
+        printf("this is the mid line");
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+ANS.12.
+#include<stdio.h>
+
+int main(){
+    char ch;
+    printf("enter the charecter");
+    scanf(" %c" ,&ch);
+    if(ch == 'z' || ch == 'x' || ch == 'c' || ch == 'v'|| ch == 'b' || ch == 'n' || ch == 'm'  ){
+        printf("this is the lower line");
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.13.
+#include<stdio.h>
+
+int main(){
+    char gender;
+    printf("enter the charecter");
+    scanf(" %c" ,&gender);
+    if(gender == 'M' || gender == 'm'  ){
+        printf("male");
+    }else if(gender =='f' || gender == 'F'){
+        printf("female");
+    }
+    else{
+        printf("input charters is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.14.
+#include<stdio.h>
+
+int main(){
+    int num;
+    printf("enter the num");
+    scanf(" %d" ,&num);
+    if(num%5 == 0 && num%4 == 0  ){
+        printf("number is divisible by 5 and 4 both");
+    }
+    
+    else{
+        printf("the number is not divisible by 5 and 4");
+    }
+    return 0;
+    
+}
+
+ANS.15.
+#include<stdio.h>
+
+int main(){
+    int num;
+    printf("enter the num");
+    scanf(" %d" ,&num);
+    if(num%2 == 0 && num%3== 0 && num%8 == 0 && num%6 == 0 ){
+        printf("number is divisible by 2 ,3,8 and 6 both");
+    }
+    
+    else{
+        printf("the number is not divisible by 2 ,3,8 and 6 both");
+    }
+    return 0;
+    
+}
+
+ANS.16.
+
+#include<stdio.h>
+
+int main(){
+    int num;
+    printf("enter the num");
+    scanf(" %d" ,&num);
+    if(num%5 == 0 || num%7== 0 || num%9 == 0  ){
+        printf("number is divisible by 5 and 7 and 9(anyone)");
+    }
+    
+    else{
+        printf("the number is not divisible by 5 and 7 and 9(anyone)");
+    }
+    return 0;
+    
+}
+
+ANS.17.
+#include<stdio.h>
+
+int main(){
+    int days;
+    printf("enter the days value");
+    scanf(" %i" ,&days);
+    if(days == 1){
+        printf("sunday");
+    }else if(days ==2){
+        printf("monday");
+    }
+    else{
+        printf("input charters is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.18.
+#include<stdio.h>
+
+int main(){
+    int month;
+    printf("enter the month value");
+    scanf(" %i" ,&month);
+    if(month == 1){
+        printf("jan");
+    }else if(month ==2){
+        printf("feb");
+    }
+    else{
+        printf("input charters is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.19.
+#include<stdio.h>
+
+int main(){
+    char lang;
+    printf("enter the lang");
+    scanf(" %c" ,&lang);
+    if(lang == 'h'){
+        printf("hindi");
+    }else if(lang =='t'){
+        printf("tamil");
+    }else if(lang =='m'){
+        printf("marwadi");
+    }
+    else{
+        printf("input charters is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.20.
+#include<stdio.h>
+
+int main(){
+    char chh;
+    printf("enter the chh");
+    scanf(" %c" ,&chh);
+    if(chh == 'a'){
+        int num1 , num2 ,sum;
+        printf("enter the first number  and second number");
+        scanf("%d%d" , &num1 ,&num2);
+        sum = num1 +num2;
+        printf("the sum is %d "  , sum);
+    }else if(chh  =='s'){
+       int num1 , num2 ,sub;
+        printf("enter the first number  and second number");
+        scanf("%d%d" , &num1 ,&num2);
+        sub = num1 -num2;
+        printf(" %dthe sub is  "  , sub);
+      printf("the sub is %d "  , sub);
+    }else if(chh  =='m'){
+       int num1 , num2 ,multi;
+        printf("enter the first number  and second number");
+        scanf("%d%d" , &num1 ,&num2);
+        multi = num1 *num2;
+        printf("the multi is %d "  , multi);
+    }
+    else if(chh  =='d'){
+       int num1 , num2 ,divide;
+        printf("enter the first number  and second number");
+        scanf("%d%d" , &num1 ,&num2);
+        divide = num1 /num2;
+        printf("the divide is %d "  , divide);
+    }
+    else{
+        printf("input charters is not matched");
+    }
+    return 0;
+    
+}
+
+ANS.21.
+#include<stdio.h>
+
+int main(){
+    char ch;
+    printf("enter the charecter");
+    scanf(" %c" ,&ch);
+    if(ch == 'q' || ch == 'w' || ch == 'e' || ch == 'r'|| ch == 't' ||      ch == 'y' || ch == 'u' || ch == 'i'|| ch == 'o' || ch== 'p'){
+        printf("this the upper line");
+    }else if(ch == 'a' || ch == 's' || ch == 'd' || ch == 'f'|| ch == 'g' || ch == 'h' || ch == 'j' || ch == 'k'|| ch == 'l'){
+        printf("this is the mid line");
+    }else if(ch == 'z' || ch == 'x' || ch == 'c' || ch == 'v'|| ch == 'b' || ch == 'n' || ch == 'm'  ){
+        printf("this is the lower line");
+    }else
+    {
+        printf("input charcter is not matched");
+    }
+    return 0;
+}
+
+
+
+
+ANS.22.
+
+#include<stdio.h>
+
+int main(){
+    char temp;
+    printf("enter the temp");
+    scanf(" %c" ,&temp);
+    if(temp == 'f' ){
+        int num;
+        printf("ennter  the temp values wich are convert into c");
+        scanf("%d" ,&num);
+        num = (num *9/5)+32;
+        printf("the temputrae in degerrr celsious %d" ,num);
+    }else if(temp == 'c' ){
+        int num;
+        printf("ennter  the temp values wich are convert into f");
+        scanf("%d", &num);
+        num = (num -32)+5/9;
+        printf("the temputrae in degerrr farhenite %d" ,num);
+    }else
+    {
+        printf("input charcter is not matched");
+    }
+    return 0;
+}
+
+ANS.23.
+#include<stdio.h>
+
+int main(){
+   
+    int sub1 ,sub2,sub3,sub4,sub5, marks;
+    printf("enter the student  subject marks");
+    scanf(" %i%i%i%i%i" ,&sub1 ,&sub2 ,&sub3 ,&sub4 ,&sub5);
+    marks = ((sub1+sub2+sub3+sub4+sub5)/500)*100;
+    
+    if(marks =<25){
+        
+        printf("student result:\n  grade F and percntage %d" , marks);
+    }else if(marks > 25 && marks <=45){
+        
+        printf("student result:\n  grade E and percntage %d" , marks);
+    }else if(marks > 45 && marks <=50){
+        
+        printf("student result:\n  grade D and percntage %d" , marks);
+    }else  if(marks > 50 && marks <=60){
+        
+        printf("student result:\n  grade C and percntage %d" , marks);
+    }else  if(marks > 80 ){
+        
+        printf("student result:\n  grade B and percntage %d" , marks);
+    }else{
+        printf("input number is in valid");
+    }
+    
+    return 0;
+}
+
+ANS.24.================================================================
+#include <stdio.h>
+
+int main() {
+    float a,b,d,g,c;
+    char q='%';
+    printf("roll no:784\nstudent name: prakul jain\nfather name: sunil jain\nmother name:madhu jain\naddress:makrana\ncontact:9256639008\n");
+     printf("enetr the marks of Physics, Chemistry and Computer Application\n");
+    scanf("%f %f %f",&a,&b,&c);
+    d= a+b+c;
+    printf ("total marks obtained %f\n",d);
+    g=d/3;
+    printf ("total percentage %f%c\n",g,q);
+    if(g<50){
+        printf("division:Third");
+    }
+    else if(g>=50 && g<60){
+        printf("division:second ");
+    }
+    else if(g<60){
+        printf("division:First");
+    }
+    return 0;
+}
+
+
+==============================================================================
+ANS.26.
+#include<stdio.h>
+int main(){
+    int unit ,price ,total_pay_amount ,discount ,amount;
+    char owner;
+    price =10;
+    printf("enter the owner name" );
+    scanf("%c" ,&owner);
+    
+    printf("enter electric unit");
+    scanf("%d" , &unit);
+    
+    amount = unit*price;
+    
+    if(unit>=1 && unit <=10){
+        discount = 10;
+        total_pay_amount = amount *(100-discount)/100;
+
+    }else if(unit <10 && unit>=20){
+        discount = 15;
+        total_pay_amount = amount *(100-discount)/100;
+    }else if(unit <20 && unit >=30){
+        discount = 30;
+        total_pay_amount = amount*(100-discount)/100;
+    }else if(unit <=50){
+        discount =50;
+        total_pay_amount = amount *(100-discount)/100;
+    }else{
+        printf("input aur not matched");
+    }
+     
+     printf("onwe name %c\n unit %d\n  amount %i\n discount %i\n total_pay_amount %i\n " ,owner ,unit ,amount ,discount ,total_pay_amount);
+    
+
+return 0;
+}
+
+=====================================================================
+ANS.27.
+#include<stdio.h>
+
+int main(){
+    
+    int income ,tax;
+    printf("enter the your income :");
+    scanf("%d" ,&income);
+    if(income<=10000){
+        printf("you dont need to pay tax");
+        
+    }else if(income>=10001 && income <=30000){
+        tax = income*10/100;
+        printf("you pay the tax %d" ,tax);
+    }else if(income >= 30001 && income <=50000){
+        tax = income*20/100;
+        printf("you pay the tax %d" ,tax);
+    }else if(income >500001){
+        tax = income*30/100;
+        printf("you pay the tax %d" ,tax);
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+=============================================================================
+ans.28.
+#include<stdio.h>
+
+int main(){
+    
+    int height ,weight ;
+    float BMI;
+    printf("enter the your height in meter :");
+    scanf("%d" ,&height);
+    printf("enter the your weight in kilogram :");
+    scanf("%d" ,&weight);
+    
+    BMI = weight/height*height;
+
+    
+    if(BMI<18.5){
+        printf("you are UNDERWEIGHT");
+        
+    }else if(BMI<=18.5 && BMI <24.9){
+        printf("you are NORMAL WEIGHT");
+    }else if(BMI<=25 && BMI <29.9){
+       printf("you are the Overweight");
+    }else if(BMI >=30){
+        printf("you are the Obesity");
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+===================================================================
+ANS.29.
+
+#include<stdio.h>
+
+int main(){
+    char day_of_time[20];
+    printf("enter the day of time ");
+    scanf("%s" ,&day_of_time[20]);
+    
+    if(day_of_time[20] == "morning"){
+        printf("Good morning!");
+    }else if(day_of_time[20] == "afternoon"){
+        printf("Good afternoon !");
+    }else if(day_of_time[20] == "evening"){
+        printf("Good evening!");
+    }else{
+        printf("input is not matched");
+    }
+    return 0;
+    
+}
+=====================================================================
+
+ANS.30.
+#include<stdio.h>
+
+int main(){
+    
+    int price ,age ;
+    printf("enter the ticket price");
+    scanf("%d" ,&price);
+    
+    printf("now enter the age of customeer");
+    scanf("%d" ,&age);
+    
+    if(age<=12){
+        price = price*50/100;
+        printf("ticket price %i " ,price);
+    }else if(age >=65){
+        price = price*30/100;
+        printf("ticket price %i" ,price);
+    }
+    else{
+        printf("input is not matcheed");
+    }
+    return 0;
+    
+}
+==========================================================================
+ANS.31.
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,284 @@
+question.1 ===================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a =45;
+    int b = 7;
+    
+    int sum = a+b;
+    
+    printf("%i" ,sum);
+    return 0;
+}
+
+question.2=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a =234;
+    int b = 55;
+    
+    int sub = a-b;
+    
+    printf("%i" ,sub);
+    return 0;
+}
+
+question3.==========================================================
+ans.#include<stdio.h>
+
+int main(){
+    int a =56;
+    int b = 4;
+    
+    int multu = a*b;
+    
+    printf("%i" ,multi);
+    return 0;
+}
+
+question.4==========================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a =22;
+    int b = 2;
+    
+    int divide = a/b;
+    
+    printf("%i" ,divide);
+    return 0;
+}
+question.5=============================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a =45;
+    int b = 67;
+    
+    int sum = a+b;
+    
+    printf("%i" ,sum);
+    return 0;
+}
+
+question.6=============================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a =23;
+    int b = 2;
+    
+    int sub = a-b;
+    
+    printf("%i" ,sub);
+    return 0;
+}
+
+question7.==========================================================
+ans.#include<stdio.h>
+
+int main(){
+    int a =34;
+    int b = 5;
+    
+    int multi = a*b;
+    
+    printf("%i" ,multi);
+    return 0;
+}
+question.8=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a =34;
+    int b = 67;
+    int c =23;
+    int d =12;
+    int e =6;
+    
+    int sum = a+b+c+d+e;
+    
+    printf("%i" ,sum);
+    return 0;
+}
+
+question.9=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a =23;
+    int b = 89;
+    int c =12;
+    int d =56;
+    
+    
+    int sum = a+b+c+d;
+    
+    printf("%i" ,sum);
+    return 0;
+}
+
+question.10=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a =56;
+    int b = 34;
+    int c =12;
+    int d =2;
+    int e =13;
+    
+    int result = a*b+c/d-e;
+    
+    printf("%i" ,result);
+    return 0;
+}
+
+question.11=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    float a =1.2;
+    float b = 6.7;
+    int c =4.5;
+    int d =2;
+    
+    
+    float result = a*b-c/d;
+    
+    printf("%f" ,result);
+    return 0;
+}
+
+question.12=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    float a =1.6;
+    int b = 12;
+    int c =2;
+    float d =7.8;
+    float e =1.5;
+    
+    float result = a*(b-c)/c+d-e;
+    
+    printf("%f" ,result);
+    return 0;
+}
+question.13=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    float a =4.5;
+    float b = 1.2;
+    int c =82;
+    int d =2;
+    float e =5.6;
+    float f =1.234;
+    
+    float result = a*b-(c/d)-e+f;
+    
+    printf("%f" ,result);
+    return 0;
+}
+
+question.14=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a =8;
+    int b = 1;
+    int c =4;
+    int d =2;
+    int e =6;
+    
+    int result = a*b+(c-d)/a+e;
+    
+    printf("%i" ,result);
+    return 0;
+}
+
+question.15=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    float a =3.4;
+    float b = 1.2;
+    float c =3.7;
+    float d =1.2;
+    int e =2;
+    float f =6.8;
+    
+    float result = a+b*(c-d)/e+f;
+    
+    printf("%f" ,result);
+    return 0;
+}
+
+question.16=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    float a =8.9;
+    float b = 1.67;
+    float c =6.21;
+    float d =5.6;
+    float e =7.8;
+    int f =34;
+    int g =157;
+    
+    float result = a*b-(c-d)+e-f+g;
+    
+    printf("%f" ,result);
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,26 @@
+#include<math.h>
+#include <stdio.h>
+
+int main()
+{
+    int num ,k ,rem ;
+    printf("enter the two numbers");
+    scanf("%d%d" ,&num ,&k);
+    int count = 0;
+    int sum = 0;
+    int i =1;
+     while(num>0){
+         num = num/10;
+         count++;
+         
+     }
+     if(count>=k){
+         while(i<=k){
+             rem = num%10;
+             sum  = 
+         }
+     }
+
+
+    return 0;
+}

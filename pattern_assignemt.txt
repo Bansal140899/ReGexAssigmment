@@ -1,0 +1,142 @@
+import java.util.*;
+public class patternns {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println("/////////pattern 1");
+        for(int i = 1; i<=n;i++){
+            for(int j =1; j<=n; j++){
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("//////pattern 2");
+        for(int i = 1; i<=n;i++){
+            for(int j =n; j>=1; j--){
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("//////pattern 3");
+        for(int i = 1; i<=n;i++){
+            for(int j =1; j<=n; j++){
+//                int k = j*j/2;
+                System.out.print(2*j-1 + " ");
+            }
+            System.out.println();
+        }
+
+        System.out.println("//////pattern 4");
+        for(int i = 1; i<=n;i++){
+            for(int j =n; j>=1; j--){
+//                int k = j*j/2;
+                System.out.print(2*j-1 + " ");
+            }
+            System.out.println();
+        }
+
+        System.out.println("//////pattern 5");
+        for(int i = 1; i<=n;i++){
+            for(int j =1; j<=n; j++){
+//
+                System.out.print(2*j + " ");
+            }
+            System.out.println();
+        }
+
+        System.out.println("//////pattern 6");
+        for(int i = 1; i<=n;i++){
+            for(int j =n; j>=1; j--){
+//
+                System.out.print(2*j + " ");
+            }
+            System.out.println();
+        }
+
+        System.out.println("//////pattern 7");
+        int num = 0;
+        for(int i = 1; i<=n;i++){
+
+            for(int j =1; j<=n; j++){
+                num = num+1;
+                System.out.print(num + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("//////pattern 8");
+        int nn = n*n;
+        for(int i = 1; i<=n;i++){
+
+            for(int j =1; j<=n; j++){
+
+                System.out.print(num + " ");
+                num = num-1;
+            }
+            System.out.println();
+        }
+
+        System.out.println("//////pattern 9");
+        int nnn = 1;
+        for(int i = 1; i<=n;i++){
+
+            for(int j =1; j<=n; j++){
+
+                System.out.print(2*nnn-1 + " ");
+                nnn = nnn+1;
+            }
+            System.out.println();
+        }
+
+        System.out.println("//////pattern 10");
+        int nnnn = n*n;
+        for(int i = 1; i<=n;i++){
+
+            for(int j =1; j<=n; j++){
+
+                System.out.print(2*nnnn-1 + " ");
+                nnnn = nnnn-1;
+            }
+            System.out.println();
+        }
+
+        System.out.println("//////pattern 11");
+        int nnnnn = 1;
+        for(int i = 1; i<=n;i++){
+
+            for(int j =1; j<=n; j++){
+
+                System.out.print(2*nnnnn + " ");
+                nnnnn = nnnnn+1;
+            }
+            System.out.println();
+        }
+        System.out.println("//////pattern 12");
+        int nnnnnn = n*n;
+        for(int i = 1; i<=n;i++){
+
+            for(int j =1; j<=n; j++){
+
+                System.out.print(2*nnnnnn + " ");
+                nnnnnn = nnnnnn-1;
+            }
+            System.out.println();
+        }
+
+        System.out.println("/////////pattern 13");
+        for(int i = 1; i<=n;i++){
+            for(int j =1; j<=n; j++){
+                System.out.print(i + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("/////////pattern 14");
+        for(int i = n; i>=1;i--){
+            for(int j =1; j<=n; j++){
+                System.out.print(i + " ");
+            }
+            System.out.println();
+        }
+
+
+
+    }}

@@ -1,0 +1,362 @@
+question.1.
+
+public class for{
+     public static void main (String [] args){
+         for(int i =1; i<=10; i++){
+            System.out.println(i);
+          }
+} 
+            
+}
+Question .2.
+
+public class forloop {
+    public static void main(String[] args) {
+        for(int i =1 ; i<=20; i++){
+            if(i%2 == 0){
+                System.out.println(i);
+            }
+        }
+
+    }
+}
+
+Question.3.
+
+public class forloop {
+    public static void main(String[] args) {
+        for(int i =1 ; i<=10; i++){
+
+                System.out.println(i*3);
+
+        }
+
+    }
+}
+
+Question.4.
+public class forloop {
+    public static void main(String[] args) {
+        for(int i =10 ; i>=1; i--){
+
+                System.out.println(i);
+
+        }
+
+    }
+}
+
+Question .5.
+public class forloop {
+    public static void main(String[] args) {
+        for(int i =1 ; i<=5; i++){
+
+                System.out.println(i);
+
+        }
+
+    }
+}
+
+Question .6.
+public class forloop {
+    public static void main(String[] args) {
+        int sum = 0;
+        for(int i =1 ; i<=100; i++){
+              sum+=i;
+        }
+        System.out.println(sum);
+
+    }
+}
+
+Question.7.
+public class forloop {
+    public static void main(String[] args) {
+        int sum = 0;
+        for(int i =1 ; i<=50; i++){
+            if(i%2 == 0) {
+                sum += i;
+            }
+        }
+        System.out.println(sum);
+
+    }
+}
+
+Qurstion.8.
+public class forloop {
+    public static void main(String[] args) {
+        int sum = 0;
+        for(int i =1 ; i<=100; i++){
+            if(i%7 == 0) {
+                sum ++;
+            }
+        }
+        System.out.println(sum);
+
+    }
+}
+
+Question.9.
+public class forloop {
+    public static void main(String[] args) {
+
+
+        int sum = 0;
+        for(int num =1234 ; num>0; num/=10){
+            int rem = num%10;
+            sum += rem;
+
+        }
+        System.out.println(sum);
+
+    }
+}
+
+Question.10.
+public class forloop {
+    public static void main(String[] args) {
+        int facto =1;
+        int num;
+        for(num =5 ; num>0; num--){
+            facto =facto*num;
+        }
+        System.out.println(facto);
+
+    }
+}
+
+Question.11.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+        Scanner sc  = new Scanner(System.in);
+        int i =1;
+
+       for(; i==1; ){
+           int num = sc.nextInt();
+           if(num < 0) i = -1;
+
+           
+
+       }
+
+    }
+}
+
+Question.12.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+        Scanner sc  = new Scanner(System.in);
+        int num = sc.nextInt();
+        int count = 0;
+
+
+       for(; num>0; num/=10){
+           if(num%10 == 5) count++;
+
+       }
+        System.out.println(count);
+
+    }
+}
+
+Question.13.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+        Scanner sc  = new Scanner(System.in);
+        int num = sc.nextInt();
+        int count = 0;
+
+
+       for(int i =2; num>i; i++){
+
+           if(num%i == 0){
+               System.out.println("this is  not prime");
+           }
+
+
+    }
+    }
+}
+
+Question .14.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+        Scanner sc  = new Scanner(System.in);
+        int num = sc.nextInt();
+        int count = 0;
+        int temp , rem;
+        temp = num;
+        int sum = 0;
+
+
+
+       for(; num>0; num/=10){
+
+         rem = num%10;
+         sum = sum*10 +rem;
+    }
+       if(temp ==  sum){
+           System.out.println("the number is pailndrome");
+       }else{
+           System.out.println("the number is not pailndrome");
+       }
+    }
+}
+
+Question.15.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+      Scanner sc=  new Scanner(System.in);
+      int password = 123456;
+      int exit = 0;
+
+        for (; exit >=0;) {
+
+           int reight_password = sc.nextInt();
+           System.out.println("this is wrong pasword pls try again");
+
+           if(reight_password == password) {
+               exit = -1;
+
+               System.out.println("password is matched");
+           }
+
+
+
+        }
+
+    }
+}
+
+Question.16,
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+        Scanner sc  = new Scanner(System.in);
+   
+for(int i =1;i<=3;i++){
+    for(int j =1; j<=10;j++){
+        System.out.println(i *j);
+    }
+    System.out.println();
+}
+
+    }
+}
+
+Question.17.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+        Scanner sc  = new Scanner(System.in);
+      int num =  sc.nextInt();
+      int sum =0;
+
+for(int i =1;i<=100;i++){
+    if(i%num == 0){
+        sum+=i;
+    }
+
+}
+        System.out.println(sum);
+
+    }
+}
+
+Question.18.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+       
+        int sum = 0;
+
+        for (int i = 1; i <= 100; i++) {
+            if (i % 3 == 0 && i % 5 == 0) {
+                System.out.println(i);
+            }
+
+
+        }
+    }
+    }
+
+Question.19.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        int count = 0;
+        int digit = 3;
+        
+
+        for (; num>0; num/=10) {
+            if(num%10 == digit){
+                count++;
+            }
+        }
+        System.out.println(count);
+    }
+    }
+
+Question.20.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+        int num1 = 6;
+        int num2 = 8;
+
+        for (int i = 2; i <= 8; i++) {
+            if (num1%i == 0 && num2%i == 0) {
+                System.out.println(i);
+            }
+        }
+    }
+}
+Question .21.
+import java.util.*;
+
+public class forloop {
+    public static void main(String[] args) {
+      Scanner sc=  new Scanner(System.in);
+      int sum =0;int avg; int count =0;int exit = 0;
+
+        for (; exit >=0;) {
+
+           int num = sc.nextInt();
+           sum+=num;
+           count++;
+           if(num == 0){
+               exit = -1;
+               count--;
+           }
+
+        }
+        System.out.println(sum);
+        System.out.println(count);
+        avg = sum/count;
+        System.out.println(avg);
+    }
+}
+
+
+
+
+  

@@ -1,0 +1,1804 @@
+ANS.1====================================================================================================
+#include<stdio.h>
+int main(){
+    int num; char a; float f;
+    printf("enter num ,char anf float values");
+    scanf("%d%c%f" ,&num ,&a ,&f);
+    
+    printf("your enter number is:%d\n your char value is : %c\n your float values is the %f\n ", num ,a,f);
+    
+    return 0;
+    
+}
+ANS.2===================================================================================================
+#include<stdio.h>
+int main(){
+    int num1 ,num2 ,sum;
+    printf("enter two number ");
+    scanf("%d%d" ,&num1 ,&num2 );
+    
+    sum =  num1+num2;
+    printf("%d" ,sum);
+    
+    return 0;
+    
+}
+ANS3.=========================================================
+#include<stdio.h>
+int main(){
+    int num1 ,num2 ,sum ,sub ,multi ,divide;
+    printf("enter two number ");
+    scanf("%d%d" ,&num1 ,&num2 );
+    
+    sum =  num1+num2;
+    sub = num1-num2;
+    multi = num1*num2;
+    divide = num1/num2;
+    
+    
+    printf("your sum is %d\n your sub is %d\n your multi is the %d\n your dividation is %d\n" ,sum ,sub ,multi ,divide);
+    
+    return 0;
+    
+}
+ANS.4.============================================================
+#include<stdio.h>
+int main(){
+    int length ,wedth ,rectangle_of_perimiter;
+    printf("enter legth and width of he rectangle number ");
+    scanf("%d%d" ,&length ,&wedth );
+    
+    rectangle_of_perimiter = (length+wedth)*2;
+    
+    
+    
+    printf("your perimiter is the of th rectangle_of_perimiter %d\n" ,rectangle_of_perimiter);
+    
+    return 0;
+    
+}
+ANS.5.============================================================
+#include<stdio.h>
+int main(){
+    int length ,wedth ,area_of_rectangle;
+    printf("enter legth and width of he rectangle number ");
+    scanf("%d%d" ,&length ,&wedth );
+    
+    area_of_rectangle = length*wedth;
+    
+    
+    
+    printf("your perimiter is the of th rectangle_of_perimiter %d\n" ,area_of_rectangle);
+    
+    return 0;
+    
+}
+
+ANS.6.=============================================================
+#include<stdio.h>
+int main(){
+    int radius , area ,daimeter ,crismutace;
+    printf("enter radius of the cricle ");
+    scanf("%d" ,&radius);
+    
+    area = (22/7)*radius*radius;
+    daimeter = radius/2;
+    crismutace = 2*(22/7)*radius;
+    
+    
+    
+    printf("your area %d\n and daimeter is %d\n your crismutace is %d\n" ,area ,daimeter ,crismutace);
+    
+    return 0;
+    
+}
+ANS.7.=============================================================
+#include<stdio.h>
+int main(){
+    int length_cm , length_meter;
+    printf("enter length OF cm ");
+    scanf("%d" ,&length_cm);
+    
+    length_meter = length_cm/100;
+    
+    
+    
+    
+    printf("your length in cm is convert into the meter is the%d\n meter" ,length_meter);
+    
+    return 0;
+    
+}
+ANS.8.==========================================================
+#include<stdio.h>
+int main(){
+    int celsius , forehnuite;
+    printf("enter the celsius tempertaure ");
+    scanf("%d" ,&celsius);
+    
+    forehnuite = celsius*(9/5)+32;
+    
+    
+    
+    
+    printf("your celsius tempuarture  is convert into the forehnuite is the%d\n tempuarture" ,forehnuite);
+    
+    return 0;
+    
+}
+ANS.9.=======================================================
+#include<stdio.h>
+int main(){
+    float celsius;
+    int forehnuite;
+    printf("enter the forehnuite tempertaure ");
+    scanf("%d" ,&forehnuite);
+    
+     celsius =(forehnuite-32)*0.55;
+    
+    
+    
+    
+    printf("your forehnuite tempuarture  is convert into the celsius is the%f\n tempuarture" ,celsius);
+    
+    return 0;
+    
+}
+ANS/10.=======================================================
+#include<stdio.h>
+int main(){
+    int days , year ,week ,month;
+    printf("enter the days ");
+    scanf("%d" ,&days);
+    
+     year = days/365;
+     week = days/7;
+     month = days/30;
+    
+    
+    
+    
+    printf(" year %d\n week %d\n month %d\n" ,year ,week ,month);
+    
+    return 0;
+    
+}
+ANS.11.=====================================================
+#include<stdio.h>
+int main(){
+    int x ,y ,power;
+    
+    
+    printf("enter the two number ");
+    scanf("%d%d" ,&x ,&y);
+    power =x;
+    
+    for(int i =1; i<y; i++){
+        power = power*x;
+    }
+    
+    
+    
+    
+    
+    printf(" the number is power %d\n" ,power);
+    
+    return 0;
+    
+}
+ANS.12.==================================================
+#include<stdio.h>
+int main(){
+    int y ;
+    
+    
+    printf("enter the one number ");
+    scanf("%d" ,&y);
+    
+    
+    for(int i =1; i<=y; i++){
+        if(i*i == y){
+            printf("%d" ,i);
+            break;
+        }else if(i*i >= y){
+            printf("%d" ,i-1);
+            break;
+        }
+    }
+    return 0;
+    
+}
+ANS.13.=================================================
+#include<stdio.h>
+int main(){
+    int x ,y ,z ;
+    
+    
+    printf("enter the two angel ");
+    scanf("%d%d" ,&y ,&x);
+     z = 180-x-y;
+    
+    printf("the third angel is %d" ,z);
+    return 0;
+    
+}
+
+ANS.14.===================================================
+#include<stdio.h>
+int main(){
+    int base ,height ;
+    float area ;
+    
+    
+    printf("enter the base ,height ");
+    scanf("%d%d" ,&base ,&height);
+     area = 0.5*base * height;
+    
+    printf("area of the tringle %f" ,area);
+    return 0;
+    
+}
+ANS.15.========================================================
+#include<stdio.h>
+int main(){
+    int arm ;
+    float area_equlint_tringle ;
+    
+    
+    
+    printf("enter the arm");
+    scanf("%d" ,&arm);
+    
+     area_equlint_tringle = 0.433*arm * arm;
+    
+    printf("area of the area_equlint_tringle %f" ,area_equlint_tringle);
+    return 0;
+    
+}
+
+ANS.16.=======================================================
+#include<stdio.h>
+int main(){
+    int p ,c ,e ,m ,h ,total ,averge;
+    float per ;
+    printf("enter the marks five sybjects pys ,chem ,english ,math ,hindi :");
+    scanf("%d%d%d%d%d" ,&p ,&c ,&e ,&m ,&h);
+    
+    total = p+c+e+m+h;
+    averge = total/5;
+    per = (total/500)*100;
+    
+    printf("total marks%d\n total averge %d\n total per %f\n" ,total ,averge ,per);
+    return 0;
+    
+}
+ANS.17.==========================================================
+#include<stdio.h>
+int main(){
+    int p ,t ,r;
+    float simple_interest ;
+    printf("enter the principle ,time ,rate :");
+    scanf("%d%d%d" ,&p ,&t ,&r );
+    
+    simple_interest = (p*t*r)/100;
+    
+    
+    printf("total simple interest %f\n" ,simple_interest);
+    return 0;
+    
+}
+ANS.18.==============================================================
+ANS.19.=========================================================
+#include<stdio.h>
+int main(){
+    int num1 ,num2;
+    
+    printf("enter the teo number");
+    scanf("%d%d" ,&num1 ,&num2 );
+    
+    if(num1>num2){
+        printf("maxmimu numbver is the %d" ,num1);
+    }else{
+        printf("maxiumn number us theb%d" ,num2);
+    }
+    
+    
+    return 0;
+    
+}
+ANS.20.=============================================================
+#include<stdio.h>
+int main(){
+    int num1 ,num2 ,num3;
+    
+    printf("enter the three number");
+    scanf("%d%d%d" ,&num1 ,&num2 ,&num3 );
+    
+    if(num1>num2){
+        if(num1>num3){
+            
+        
+        printf("maxmimu numbver is the %d" ,num1);
+        }else{
+            printf("maxmimu numbver is the %d" ,num3);
+        }
+    }else{
+        if(num2>num3){
+            printf("maxiumn number us theb%d" ,num2);
+        }else{
+            printf("maxmimu numbver is the %d" ,num3);
+        }
+    }
+ANS.21.======================================================
+#include<stdio.h>
+int main(){
+    int number;
+    
+    printf("enter the  number");
+    scanf("%d" ,&number );
+    
+    if(0>number){
+    
+            
+        
+        printf("the number is positive");
+    }else if(number<0){
+        printf("the number is negative");
+    }
+    else if(number == 0){
+        printf("the numbr is zero");
+        
+    }else{
+        printf("input is not matched");
+    }
+    
+    
+    return 0;
+    
+}
+ANS.22.==================================================
+#include<stdio.h>
+int main(){
+    int number;
+    
+    printf("enter the  number");
+    scanf("%d" ,&number );
+    
+    if(number%5 == 0 && number%11 == 0){
+    
+            
+        
+        printf("the number is divisbe is 5 and 11");
+    }else{
+        printf("the number is not divisble  by 5 and 11");
+    }
+    
+    
+    
+    return 0;
+    
+}
+ANS.23.==============================================
+#include<stdio.h>
+int main(){
+    int number;
+    
+    printf("enter the  number");
+    scanf("%d" ,&number );
+    
+    if(number%2 == 0 ){
+    
+            
+        
+        printf("THE NUMBER IS EVEN");
+    }else{
+        printf("THE NUMBER IS ODD");
+    }
+    
+    
+    
+    return 0;
+    
+}
+
+ANS.24.=================================================
+#include<stdio.h>
+int main(){
+    int YEAR;
+    
+    printf("enter the  number");
+    scanf("%d" ,&YEAR );
+    
+    if(YEAR%4 == 0 ){
+    
+            
+        
+        printf("THE YEAR IS leap year");
+    }else{
+        printf("THE YEAR IS  not leap year");
+    }
+    
+    
+    
+    return 0;
+    
+}
+ANS.25.===============================================
+
+    
+    
+   
+    
+}
+ANS.26.==========================================================
+#include<stdio.h>
+int main(){
+    char word;
+    
+    printf("enter the  number");
+    scanf("%c" ,&word );
+    
+    if(word == 'a' || word == 'i' || word == 'o' || word == 'u' || word == 'e'){
+        
+    
+            
+        
+        printf("vowel");
+    }else{
+        printf("constant");
+    }
+    
+    
+    
+    return 0;
+    
+}
+ANS.27.=======================================================
+#include<stdio.h>
+int main(){
+    char word;
+    
+    printf("enter the  number");
+    scanf("%c" ,&word );
+    
+    if(word == 'a' || word == 'i' || word == 'o' || word == 'u' || word == 'e'){
+        
+    
+            
+        
+        printf("charcter");
+    }else if(word == 1 || word == 2){
+        printf("number");
+    }else{
+        printf("special charcter");
+    }
+    
+    
+    
+    return 0;
+    
+}
+ANS.28.=========================================
+#include<stdio.h>
+int main(){
+    char word;
+    
+    printf("enter the  CHARCTER");
+    scanf("%c" ,&word );
+    
+    if(word == 'a' || word == 'i' || word == 'o' || word == 'u' || word == 'e'){
+        
+    
+            
+        
+        printf("LOWER CASE");
+    }else if(word == 'A' || word == 'I' || word == 'O' || word == 'U' || word == 'E'){
+        printf("UPPER CASE");
+    }else{
+        printf("input is not matched");
+    }
+    
+    
+    
+    return 0;
+    
+}
+ANS.29.===================================================
+#include<stdio.h>
+int main(){
+    int i;
+    
+    printf("enter the  number");
+    scanf("%i" ,&i );
+    
+    if(i == 1){
+         printf("sunday");
+    }else if(i ==2){
+        printf("monday");
+    }else if(i == 3){
+        printf("tuesday");
+    }else if(i ==4){
+        printf("wenesday");
+    }else if(i == 5){
+        printf("thrusday");
+    }else if(i ==6){
+        printf("friday");
+    }else if(i == 7){
+        printf("saturday");
+    }else{
+        printf("input is not matched");
+    }
+    
+    
+    
+    return 0;
+    
+}
+ANS.30.=====================================================
+#include<stdio.h>
+int main(){
+    int i;
+    
+    printf("enter the  MONTH");
+    scanf("%i" ,&i );
+    
+    if(i == 1 || i ==3 || i==5|| i ==7 || i ==9 || i ==11){
+         printf("31 days");
+    }else if(i ==2 || i == 4 || i ==6 || i == 8 || i==10 || i== 12){
+        printf("30 days");
+    
+    }else{
+        printf("input is not matched");
+    }
+    
+    
+    
+    return 0;
+    
+}
+ANS.31 ==========================================================
+ANS.32.========================================================
+#include<stdio.h>
+int main(){
+    int A1 ,A2 ,A3 , sum_of_angel;
+    
+    printf("enter angels of the tringle a1,a2 ,a3");
+    scanf("%i%i%i" ,&A1 ,&A2 ,&A3 );
+    sum_of_angel = A1+A2+A3;
+    
+    if(sum_of_angel == 180){
+         printf("tringle is valid");
+    
+    
+    }else{
+        printf("tringle is not valid");
+    }
+    
+    
+    
+    return 0;
+    
+}
+ANS.33.=============================================
+#include<stdio.h>
+int main(){
+    int A1 ,A2 ,A3 ;
+    
+    printf("enter sides of the tringle a1,a2 ,a3");
+    scanf("%i%i%i" ,&A1 ,&A2 ,&A3 );
+    
+    
+    if(A1+A2>A3 && A1+A3>A2 && A2+A3>A1){
+         printf("tringle is valid");
+    
+    
+    }else{
+        printf("tringle is not valid");
+    }
+    
+    
+    
+    return 0;
+    
+}
+ANS.34.========================================================
+#include<stdio.h>
+int main(){
+    int side1 ,side2 ,side3 ;
+    
+    printf("enter sides of the tringle a1,a2 ,a3");
+    scanf("%i%i%i" ,&side1 ,&side2 ,&side3 );
+    
+    
+    if ((side1 + side2 > side3) && (side1 + side3 > side2) && (side2 + side3 > side1)) {
+        // Check the type of triangle
+        if (side1 == side2 && side2 == side3) {
+            printf("The triangle is equilateral.\n");
+        } else if (side1 == side2 || side1 == side3 || side2 == side3) {
+            printf("The triangle is isosceles.\n");
+        } else {
+            printf("The triangle is scalene.\n");
+        }
+    } else {
+        printf("The triangle is not valid.\n");
+    }
+
+    
+    
+    return 0;
+    
+}
+
+ANS.36.=======================================================
+#include<stdio.h>
+int main(){
+    int buy ,sell ,loss , profit ;
+    
+    printf("enter the buy and sell value");
+    scanf(" %i%i" ,&buy ,&sell);
+    
+    
+    
+        if (buy>sell) {
+            loss = buy-sell;
+            printf("loss %d\n" ,loss);
+        } else if(buy<sell){
+            profit = sell - buy;
+            printf("profit %d\n" ,profit);
+        }
+     else {
+        printf("input is not matched");
+    }
+
+    
+    
+    return 0;
+    
+}
+ANS.37.================================================================
+
+#include<stdio.h>
+int main(){
+    int p ,c ,e ,m ,b ,total ;
+    float per ;
+    printf("enter the marks five sybjects pys ,chem ,computer ,math ,bilogy :");
+    scanf("%d%d%d%d%d" ,&p ,&c ,&e ,&m ,&b);
+    
+    total = p+c+e+m+b;
+    per = (total/500)*100;
+    
+    if(per >=90){
+        printf("grade A");
+    }else if(per>=80 && per <=90){
+        printf("grade B");
+    }else if(per>=70 && per <=80){
+        printf("grade C");
+    }else if(per>=60 && per <=70){
+        printf("grade D");
+    }else if(per>=40 && per <=60){
+        printf("grade E");
+    }else if(per<40 ){
+        printf("grade F");
+    }
+    return 0;
+    
+}
+
+ANS.38.============================================================
+ANS.39.=====================================================
+ANS.40.=====================================================
+
+#include<stdio.h>
+int main(){
+    int i;
+    
+    printf("enter the  number");
+    scanf("%i" ,&i );
+    
+    switch(i){
+        case 1:
+         printf("sunday");
+         break;
+        case 2:
+        printf("monday");
+        break;
+        case 3:
+        printf("tuesday");
+        break;
+       case 4:
+        printf("wenesday");
+        break;
+       case 5:
+        printf("thrusday");
+        break;
+       case 6:
+        printf("friday");
+        break;
+       case 7:
+        printf("saturday");
+        break;
+       default:
+        printf("input is not matched");
+    }
+    
+    
+    
+    return 0;
+}
+
+ANS.41.===============================================
+#include<stdio.h>
+int main(){
+    int i;
+    
+    printf("enter the  number");
+    scanf("%i" ,&i );
+    
+    switch(i){
+        case 2:
+         printf("30 DAYS");
+         break;
+        case 4:
+        printf("30 DAYS");
+        break;
+        case 6:
+        printf("30 DAYS");
+        break;
+       case 8:
+        printf("30 DAYS");
+        break;
+       case 10:
+        printf("30 DAYS");
+        break;
+       case 12:
+        printf("30 DAYS");
+        break;
+       case 1:
+         printf("31 DAYS");
+         break;
+        case 3:
+        printf("31 DAYS");
+        break;
+        case 5:
+        printf("31 DAYS");
+        break;
+       case 7:
+        printf("31 DAYS");
+        break;
+       case 9:
+        printf("31 DAYS");
+        break;
+       case 11:
+       printf("31 DAYS");
+        break;
+       default:
+        printf("input is not matched");
+    }
+    
+    
+    
+    return 0;
+}
+ANS.42.========================================================
+ANS.43.=====================================================
+#include <stdio.h>
+
+int main() {
+    int num1, num2;
+
+    
+    printf("Enter two numbers:");
+    scanf("%d %d", &num1, &num2);
+
+    switch (num1 > num2) {
+        case 1:
+            printf("The maximum number is: %d\n", num1);
+            break;
+        case 0:
+            switch (num1 < num2) {
+                case 1:
+                    printf("The maximum number is: %d\n", num2);
+                    break;
+                case 0:
+                    printf("Both numbers are equal.\n");
+                    break;
+            }
+            break;
+    }
+
+    return 0;
+}
+ANS.44.=====================================================
+#include <stdio.h>
+
+int main() {
+    int num1;
+
+    
+    printf("Enter numbers:");
+    scanf("%d ", &num1);
+
+    switch (num1%2 == 0) {
+        case 1:
+            printf("The  number is EVEN: %d\n", num1);
+            break;
+        case 0:
+            
+                    printf("The  number is ODD: %d\n", num1);
+                    break;
+                
+    }
+
+    return 0;
+}
+ANS.45.===========================================================
+#include <stdio.h>
+
+int main() {
+    int num1;
+
+    
+    printf("Enter numbers:");
+    scanf("%d", &num1);
+
+    switch (num1>0) {
+        case 1:
+            printf("The  number is psitive: %d\n", num1);
+            break;
+        case 0:
+             switch(num1<0){
+                 case 1:
+                 printf("The  number is negative: %d\n", num1);
+                 break;
+                 case 0:
+                 switch(num1 ==0){
+                     case 1:
+                     printf("number is zeros");
+                     break;
+                 }
+             }
+             break;
+        default:
+        printf("input is not matched");
+                
+                
+    }
+
+    return 0;
+}
+
+
+ANS.46.==========================================================
+ANS.47.==========================================================
+#include <stdio.h>
+
+int main() {
+    int num1 ,num2 ,sum,multi ,divide ,sub ,operation;
+
+    
+    printf("Enter  two numbers:");
+    scanf("%d%d%d", &num1 ,&num2 ,&operation);
+
+    switch (operation) {
+        case 1:
+            printf("The  sum is : %d\n", num1+num2);
+            break;
+        case 2:
+            printf("The  sub is : %d\n", num1-num2);
+            break;
+        case 3:
+         printf("the divide is : %d\n" ,num1/num2);
+             break;
+         case 4:
+         printf("the multi is : %d\n" ,num1*num2);
+             break;
+        default:
+        printf("input is not matched");
+                
+                
+    }
+
+    return 0;
+}
+ANS.48.=====================================================================
+#include <stdio.h>
+
+int main() {
+    int num1 , i;
+    i =1;
+    printf("enter the number is");
+    scanf("%d" ,&num1);
+    while(num1>=i){
+        printf(" %d" ,i);
+        i++;
+    }
+    
+        
+    
+
+    return 0;
+}
+ANS.49.===============================================================
+#include <stdio.h>
+
+int main() {
+    int num1 , i;
+    i =1;
+    printf("enter the number is");
+    scanf("%d" ,&num1);
+    while(num1>=i){
+        printf(" %d" ,num1);
+        num1--;
+    }
+    
+        
+    
+
+    return 0;
+}
+ANS.50.================================================================
+#include <stdio.h>
+
+int main() {
+    char ch = 'a'; 
+
+    
+    while (ch <= 'z') {
+        printf("%c ", ch);
+        ch++;
+    }
+
+    printf("\n"); 
+    return 0;
+}
+
+ANS.51.=====================================================================
+#include <stdio.h>
+
+int main() {
+    int num = 100; 
+
+    
+    while (num >= 1) {
+        if(num%2 == 0){
+             printf("%i ", num);
+        }
+        num--;
+        printf("\n"); 
+        
+    }
+
+   
+    return 0;
+}
+
+ANS.52.=====================================================================
+#include <stdio.h>
+
+int main() {
+    int num = 1; 
+
+    
+    while (num <= 100) {
+        if(num%2 != 0){
+             printf("%i ", num);
+        }
+        num++;
+        printf("\n"); 
+        
+    }
+
+   
+    return 0;
+}
+
+ANS.53.==========================================================================
+#include <stdio.h>
+
+int main() {
+    int num ; 
+    int sum =0;
+    int i =1;
+    printf("enter the number");
+    scanf("%d" ,&num);
+
+    
+    while (num >= i) {
+       sum =sum+i;
+        i++;
+        
+        
+    }
+printf("%d" ,sum); 
+   
+    return 0;
+}
+
+ANS.54.==========================================================================
+#include <stdio.h>
+
+int main() {
+    int num ; 
+    int sum =0;
+    int i =1;
+    printf("enter the number");
+    scanf("%d" ,&num);
+
+    
+    while (num >= i) {
+        if(i%2 ==0){
+            
+        
+       sum =sum+i;
+        }
+        i++;
+        
+        
+    }
+printf("%d" ,sum); 
+   
+    return 0;
+}
+
+ANS.55.===========================================================================
+#include <stdio.h>
+
+int main() {
+    int num ; 
+    int sum =0;
+    int i =1;
+    printf("enter the number");
+    scanf("%d" ,&num);
+
+    
+    while (num >= i) {
+        if(i%2 !=0){
+            
+        
+       sum =sum+i;
+        }
+        i++;
+        
+        
+    }
+printf("%d" ,sum); 
+   
+    return 0;
+}
+
+ANS.56.===========================================================================
+#include <stdio.h>
+
+int main() {
+    int num ; 
+    int i =1;
+    printf("enter the number");
+    scanf("%d" ,&num);
+
+    
+    while (10>= i) {
+        printf("%d\n ", num*i);
+        i++;
+        
+    }
+
+   
+    return 0;
+}
+
+ANS.57.==========================================================================
+#include <stdio.h>
+
+int main() {
+    int num ,rem ,count; 
+    count =0;
+    
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+
+    
+    while (num>0) {
+        num = num/10;
+        
+        count++;
+        
+    }
+    printf("%d" ,count);
+
+   
+    return 0;
+}
+
+ANS.58.====================================================================
+#include <stdio.h>
+
+int main() {
+    int num ,rem ,count , first ,last; 
+    count =0;
+   
+    
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+     last = num%10;
+
+    
+    while (num>0) {
+        rem = num%10;
+        first = num;
+        
+        num = num/10;
+         
+        
+    }
+    printf("first digit %d\n and last digit %d\n" ,first ,last);
+
+   
+    return 0;
+}
+ANS.59.===================================================================
+#include <stdio.h>
+
+int main() {
+    int num ,rem ,count , first ,last; 
+    count =0;
+   
+    
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+     last = num%10;
+
+    
+    while (num>0) {
+        rem = num%10;
+        first = num;
+        
+        num = num/10;
+         
+        
+    }
+    printf(" THE SUM OF THE first digit  and last digit %d\n" ,first + last);
+
+   
+    return 0;
+}
+ANS.60.=====================================================================
+ANS.61.=====================================================================
+#include <stdio.h>
+
+int main() {
+    int num ,rem ,count ,; 
+    count =0;
+   
+    
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+     last = num%10;
+
+    
+    while (num>0) {
+        rem = num%10;
+        count = count+rem;
+        
+        num = num/10;
+         
+        
+    }
+    printf(" THE SUM OF THE first digit  and last digit %d\n" ,count);
+
+   
+    return 0;
+}
+
+ANS.62.========================================================================
+#include <stdio.h>
+
+int main() {
+    int num ,rem ,count ; 
+    count =1;
+   
+    
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+     
+
+    
+    while (num>0) {
+        rem = num%10;
+        count = count*rem;
+        
+        num = num/10;
+         
+        
+    }
+    printf(" THE MULTIFIACTION  OF THE  digitS %d\n" ,count);
+
+   
+    return 0;
+}
+ANS.63.========================================================================
+#include <stdio.h>
+
+int main() {
+    int num ,rem ,count ; 
+    count =0;
+   
+    
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+     
+
+    
+    while (num>0) {
+        rem = num%10;
+        count = count*10+rem;
+        
+        num = num/10;
+         
+        
+    }
+    printf(" THE REBERSE OF THE NUMBER %d\n" ,count);
+
+   
+    return 0;
+}
+
+ANS.64.=============================================================================
+#include <stdio.h>
+
+int main() {
+    int num ,rem ,count ; 
+    count =0;
+   
+    
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+    int temp = num;
+     
+
+    
+    while (num>0) {
+        rem = num%10;
+        count = count*10+rem;
+        
+        num = num/10;
+         
+        
+    }
+    if(temp == count){
+        printf("  the number is paildrome number");
+
+        
+    }else{
+        printf("the number is not pailndorme");
+    }
+    
+   
+    return 0;
+}
+
+ANS.65.===============================================================
+ANS.66.=================================================================
+#include <stdio.h>
+
+int main() {
+    int num  ; 
+    
+   
+    
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+    switch (num){
+        
+    
+     case 0: printf("Zero "); break;
+        case 1: printf("One "); break;
+        case 2: printf("Two "); break;
+        case 3: printf("Three "); break;
+        case 4: printf("Four "); break;
+        case 5: printf("Five "); break;
+        case 6: printf("Six "); break;
+        case 7: printf("Seven "); break;
+        case 8: printf("Eight "); break;
+        case 9: printf("Nine "); break;
+        default: printf("Invalid digit ");
+    }
+     
+
+    
+    
+   
+    return 0;
+}
+ANS.67.=================================================================
+#include <stdio.h>
+
+int main() {
+    int i;
+
+    
+    printf("ASCII Table:\n");
+    printf("Character\nASCII Value\n");
+
+    // Loop through all ASCII values
+    for (i = 0; i <= 127; i++) {
+        printf("%c\n %d\n", i, i);
+    }
+
+    return 0;
+}
+
+ANS.68.=====================================================================
+#include <stdio.h>
+
+int main() {
+    int num;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    
+    printf("Factors of %d are: ", num);
+    for (int i = 1; i <= num; i++) {
+        if (num % i == 0) {
+            printf("%d ", i);
+        }
+    }
+
+    printf("\n");
+    return 0;
+}
+ANS.69.===================================================================
+#include <stdio.h>
+
+int main() {
+    int num ,sum;
+    sum =0;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    
+    printf("Factors of %d are: ", num);
+    for (int i = 1; i <= num; i++) {
+        if (num % i == 0) {
+            sum =sum+i;
+        }
+    }
+
+    printf("%d\n" ,sum);
+    return 0;
+}
+ANS.70.========================================================================
+#include <stdio.h>
+
+int main() {
+    int num;
+      int fact = 1;
+    
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    
+    
+    for (int i = 1; i <= num; i++) {
+        fact = fact*i;
+    }
+
+    printf("%d\n" ,fact);
+    return 0;
+}
+ANS.71.=================================================================
+ANS.72.==================================================================
+ANS.73.=====================================================================
+#include <stdio.h>
+
+int main() {
+    int num;
+      int fact = 1;
+    
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    
+    
+    for (int i = 2; i < num; i++) {
+        if(num%i == 0){
+            printf("the number is not prime");
+        }
+    }
+    printf("the number is the prime");
+   
+
+    
+    return 0;
+}
+ANS.74.==========================================================================
+ANS.75.========================================================================
+ANS.76.========================================================================
+ANS.77.==========================================================================
+#include <stdio.h>
+
+int main() {
+    int num ,rem ,sum;
+    sum =0;
+    
+    
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    int temp = num;
+    while(num>0){
+        rem =num%10;
+        sum = sum+rem*rem*rem;
+        num = num/10;
+    }
+    if(temp == sum){
+        printf("the number is the armstrong ");
+    }else{
+        printf("the number is the not armstorng");
+    }
+    
+    
+    return 0;
+}
+ANS.78.===============================================================================
+ANS.79.===============================================================================
+ANS.80.===============================================================================
+ANS.81.===============================================================================
+ANS.82.================================================================================
+ANS.83.===============================================================================
+#include<stdio.h>
+int main(){
+    int num ,f1, f2 ,f3 ;
+    f1= 0;
+    f2 =1;
+    printf("enter the number :");
+    scanf("%d" ,&num);
+    printf("%d %d " ,f1 ,f2);
+    
+    while(num>2){
+        f3 = f1+f2;
+        f1= f2;
+        f2 = f3;
+        printf("%d " ,f3);
+        num--;
+    }
+}
+ANS.84.====================================================================================
+#include<stdio.h>
+int main(){
+    float item1 ,item2 ,avg;
+    int item_number1 ,item_number2;
+    
+    printf("enter the weghit of item1 nd item2 " );
+    scanf("%f%f" ,&item1 ,&item2);
+    
+    printf("enter the number of item1 ,and item2");
+    scanf("%d%d" ,&item_number1,&item_number2);
+    
+    avg = (item1*item_number1+item2*item_number2)/(item_number2+item_number1);
+    
+    printf("%f" ,avg);
+    return 0;
+}
+
+ANS.85.==================================================================================
+#include<stdio.h>
+int main(){
+    float hour ,price  ,total_salary;
+    int emp_id;
+    
+    printf("enter the emp_id ,and hour and price " );
+    scanf("%d%f%f" ,&emp_id ,&hour ,&price);
+    
+    total_salary = hour*price;
+    
+    printf("emp_id%d \n and salary %f" ,emp_id ,total_salary);
+    
+    return 0;
+}
+
+ANS.86.==============================================================================
+#include<stdio.h>
+int main(){
+    float km ,petrol ,avg;
+    
+    printf("enter the total km ,and total petrol in liter " );
+    scanf("%f%f" ,&km ,&petrol);
+    avg = km/petrol;
+    
+
+    
+    printf("total avg of bike is the %f" ,avg);
+    
+    return 0;
+}
+ANS.87.===============================================================================
+#include<stdio.h>
+int main(){
+    int days ,year ,month ,week;
+    
+    printf("enter the days " );
+    scanf("%d" ,&days);
+    year = days/365;
+    month = days/31;
+    week = days/7;
+    
+    printf("days%d\n year %d\n month %d\n week %d\n" ,days ,year ,month ,week);
+    
+
+    
+    
+    
+    return 0;
+}
+
+ANS.88.===========================================================================
+#include<stdio.h>
+int main(){
+    int seconds , hour ,minutes,rem ,rem1 ,sconds1 ;
+    
+    printf("enter the second " );
+    scanf("%d" ,&seconds);
+    
+    hour = seconds/3600;
+    rem = seconds%3600;
+    
+    minutes = rem/60;
+    rem1 = minutes%60;
+    sconds1 = rem;
+    
+    printf("hour%d\n minute %d\n second %d\n " ,hour ,minutes ,sconds1);
+    
+
+    
+    
+    
+    return 0;
+}
+
+ANS.89.====================================================================
+#include<stdio.h>
+int main(){
+    int days ,month ,year  ,rem ,rem1 ,week;
+    
+printf("enter the days ");
+scanf("%d" ,&days);
+
+year = days/365;
+rem = days/365;
+month = rem/31;
+rem1  =rem%31;
+week = rem1/7;
+
+printf("year %d month %d week %d" ,year ,month ,week);
+
+
+    return 0;
+}
+
+ANS.90.=======================================================================
+ANS.91.=======================================================================
+#include<stdio.h>
+int main(){
+    int num1 ,num2 ,num3;
+    
+    printf("enter the three number");
+    scanf("%d%d%d" ,&num1 ,&num2 ,&num3);
+    if(num1>num2){
+        
+            if(num1>num3){
+                printf("%d" ,num1);
+            }else(num1<num3){
+                printf("%d" ,num3);
+            }
+        }else {
+            if(num2>num3){
+                printf("%d " ,num2);
+                
+            }else(num2<num3){
+                printf("%d" ,num3);
+            }
+        }
+    
+  
+
+    return 0;
+}
+ANS.92.===============================================================================
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+    float x1, y1, x2, y2, distance;
+    printf("Input x1: AND x2 ");
+    scanf("%f%f", &x1 ,&x2);
+    printf("Input y1: and y2 ");
+    scanf("%f%f", &y1 ,&y2);
+
+   
+   
+    distance = sqrt(pow(x2 - x1, 2) + pow(y2 - y1, 2));
+
+
+    printf("Distance between the said points: %.4f\n", distance);
+
+    return 0;
+}
+
+ANS.93.====================================================================================
+#include <stdio.h
+
+int main() {
+  int num ;
+  printf("enter the number");
+  scanf("%d" ,&num);
+  
+  for(int i =1;i<=num; i++){
+      if(i%2 == 0){
+          printf("%d " ,i);
+      }
+  }
+
+   
+   
+    
+
+    return 0;
+}
+
+
+ANS.94.=======================================================================================
+#include <stdio.h>
+
+int main() {
+  int num ,num1 ,postive ,negative;
+  postive= 0;
+  negative =0;
+  
+  printf("enter the number");
+  scanf("%d" ,&num);
+  
+  while(num>0){
+      printf("enter the number");
+      scanf("%d" ,&num1);
+      if(num1>0){
+          postive++;
+      }else if(num1<0){
+          negative++;
+      }
+      num--;
+      
+  }
+printf("%d\n" ,postive);
+printf("%d\n" ,negative);
+   
+   
+    
+
+    return 0;
+}
+
+
+ANS.95.=======================================================================================
+#include <stdio.h>
+
+int main() {
+  int num ,num1 ,postive ,negative ,sum;
+  postive= 0;
+  negative =0;
+  sum =0;
+  
+  printf("enter the number");
+  scanf("%d" ,&num);
+  
+  while(num>0){
+      printf("enter the number");
+      scanf("%d" ,&num1);
+      if(num1>0){
+          sum =sum+num1;
+          postive++;
+      }else if(num1<0){
+          negative++;
+      }
+      num--;
+      
+  }
+printf("%d\n" ,sum/postive);
+printf("%d\n" ,negative);
+   
+   
+    
+
+    return 0;
+}
+
+ANS.96.================================================================================
+#include <stdio.h>
+
+int main() {
+  int num ,num1 ,postive ,negative ,sum;
+  postive= 0;
+  negative =0;
+  sum =0;
+  
+  printf("enter the number");
+  scanf("%d" ,&num);
+  
+  while(num>0){
+      printf("enter the number");
+      scanf("%d" ,&num1);
+      if(num1%2!=0){
+          sum =sum+num1;
+          postive++;
+      }else if(num1<0){
+          negative++;
+      }
+      num--;
+      
+  }
+printf("%d\n" ,sum);
+printf("%d\n" ,negative);
+   
+   
+    
+
+    return 0;
+}
+ANS.97.====================================================================
+#include <stdio.h>
+
+int main() {
+  int num;
+  
+  
+  printf("enter the number");
+  scanf("%d" ,&num);
+  
+ 
+
+for(int i =1;  i<=num;i++){
+    if(i%2 ==0){
+        int temp = i*i;
+        printf("%d \n" ,temp);
+    }
+}
+   
+    
+
+    return 0;
+}
+
+ANS.98.====================================================================
+#include <stdio.h>
+
+int main() {
+  int  i;
+  
+  
+  printf("enter the number");
+  scanf("%d" ,&i);
+  
+ 
+if(i%2 == 0){
+    if(i>0){
+        printf("postive even");
+    }else{
+        printf("negative even");
+    }
+}else if(i%2 !=0){
+    if(i<0){
+        printf("negative odd");
+    }else{
+        printf("postive odd");
+    }
+    
+}
+ANS.99.===================================================================
+
+
+
+

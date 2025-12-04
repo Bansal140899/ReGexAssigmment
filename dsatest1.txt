@@ -1,0 +1,155 @@
+solution 1.
+=============================================================
+  Public Class Math{
+      public static boolean mathexpression(int a ,int b ,int c){
+      boolean isvalid = false;
+      if(a+b == c || a-b==c || a*b ==c || a/b==c){
+           isvalid = true;
+         }
+     if(isvalid== true){
+      system.out.println("ture");
+     }else{
+    system.out.println("flase");
+    }
+    
+    return isvalid;
+}
+       
+   
+   		
+	public static void main(String [] args){
+          Scanner sc = new Scanner(System.in);
+          int a = sc.nextInt();
+          int b = sc.nextInt();
+	  int c = sc.nextInt();  
+
+      Boolean isvalid =  mathexpression(a ,b ,c);
+      system.out.println(isvalid);
+}
+}
+
+SOLUTION 3.
+=============================================================
+public class main{
+ 
+public static void printarr(int arr[]){
+ for(int i =0; i<arr.length; i++){
+    system.out.println(arr[i]);
+}
+}
+  public static int[] product(int arr[]){
+     int n = arr.length;
+     int product;
+     int arr2[] = new int[n];
+
+   for(int i = 0; i<n; i++){
+     product = product*arr[i];
+     }
+   for(int i=0; i<=n; i++){
+      arr2[i] = product/arr[i];
+    }
+    printarr(arr2[]);
+    return arr2[];
+   }
+public static void main(string args[]){
+    int arr[] = {1 ,2 ,3 ,4};
+    product(arr);
+
+
+solution 4.
+==============================================
+ 	public class Main{
+         public static int maxsumlenht(int arr[] ,k){
+          int n = arr.length;
+          int maxlenght = 0;
+          
+          
+          for(int i =0;  i<n; i++){
+     	  	for(int j =i; j<n; j++){
+			int sum = 0;
+   			for(int k = i; k<=j; k++;){
+				int temp = j;
+                         	sum = sum+arr[k];
+                         }
+                        if(sum == k && maxlenght<j){
+                                maxlength = j;
+                         }
+		}
+       }
+     	system.out.println(maxlength);
+	return maxlength;
+}
+
+
+		public static void main (string [] args){
+		Scanner sc = new Scanner(System.in);
+		int arr[] = {1 ,2,3 ,1,1,1,1};
+                int k = sc.nextInt();
+              
+               maxsumlenht(arr ,k);
+}
+               
+solution 5.
+=========================================================== 
+
+
+
+	public class Main{
+         public static int maxavg(int arr[] ){
+          int n = arr.length;
+          int maxavg = 0;
+          
+          
+          for(int i =0;  i<n; i++){
+     	  	for(int j =i; j<n; j++){
+                          int sum =0;
+   			for(int k = i; k<=j; k++;){
+				int temp = j;
+                         	sum = sum+arr[k];
+                         }
+                         int avg = sum/j;
+                         	if(maxavg<avg){
+                             		maxavg = avg;
+                            	}
+
+                       	}
+       }
+     	system.out.println(maxavg);
+	return maxavg;
+}
+
+
+		public static void main (string [] args){
+		Scanner sc = new Scanner(System.in);
+		int arr[] = {1 ,2,3 ,1,1,1,1};
+                
+              
+               maxavg(arr);
+}
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      
+
+        

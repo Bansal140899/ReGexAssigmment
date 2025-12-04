@@ -1,0 +1,212 @@
+ans.1.
+ALGROTIM:
+Step 1->  START
+
+Step 2 -> input two number a and b;
+
+Step 3-> compare a and b with comparsion operator.
+
+Step 4-> read the result
+
+Step 5-> Stop
+
+PSUEDO:
+
+STEP 1-> BEGIN 
+
+STEP 2->input two number a =10 ,b =20;
+
+STEP 3-> Compare a>b;
+
+STEP 4-> retrun a;
+
+STEP 5-> stop;
+=======================================================
+
+ans.2.
+ALGROTIM:
+Step 1->  START
+
+Step 2 -> input two number a and b  ,c;
+
+Step 3-> compare a and b with comparsion operator findour the maximum number.
+
+STEP 4->Compaere the maximum number and c find out max number.
+
+Step 5->read the result
+
+Step 6-> Stop
+
+PSUEDO:
+
+STEP 1-> BEGIN 
+
+STEP 2->input two number a =10 ,b =20 ,c=30;
+
+STEP 3-> Compare a>b output b=20 greate then;
+
+STEP 4-> compare b>c output the greater;
+
+STEP 5-> stop;
+
+
+====================================================
+ans.3.
+ALGROTIM:
+Step 1->  START
+Step 2 -> input a number;
+Step 3-> check if num  is divisible  by 2 and remobider 0;
+STEP 4->if step 3 is true then even ; otherwise odd 
+
+Step 5-> Stop
+
+PSUEDO:
+Start
+Input num
+If num % 2 == 0 then
+    Print "Even"
+Else
+    Print "Odd"
+End
+
+============================================
+
+ANS 4.=>
+ALGROTIM:
+Step 1->  START
+Step 2 -> input a number;
+Step 3-> check if num  is greater then 0 then positive and less then 0 then negative and eqal 0 then zero;
+Step 5-> Stop
+
+
+PSUEDO:
+Start
+Input num
+If num > 0 then
+    Print "positve"
+if else num < 0  then
+    print "negative"
+else 
+      zero
+End
+
+=====================================================
+ANS 5.=>
+ALGROTIM:
+Step 1->  START
+Step 2 -> input a year;
+Step 3-> check if year divisber by 4 and not diviscle by 100 or year divisible by 400  reminder is zero;
+Step 5-> Stop
+
+
+PSUEDO:
+Start
+Input year
+If year % 4 == 0 && year % 100 != 0 || year % 400 == 0 then
+    Print "leap year";
+
+else 
+      print "non leap year";
+End
+
+=========================================================
+ANS 6.=>
+ALGROTIM:
+Step 1->  START
+Step 2 -> input char;
+Step 3-> check char is between in (a ,I ,o ,u ,e) THEN VOWEL OTHER WISE CONSTANT;
+Step 5-> Stop
+
+
+PSUEDO:
+Start
+Input char
+If char = "a" or char = "I" or char = "o" or char = "e" or char = "u"  then
+    Print "vowel" ;
+
+else 
+      print "constant";
+End
+
+===========================================================
+ANS 7.=>
+ALGROTIM:
+Step 1->  START
+Step 2 -> input num;
+Step 3-> check num  is divisible by 5 and 11 and rem is zero;
+Step 5-> retrun 
+step 6->stop
+
+
+PSUEDO:
+Start
+Input num
+If num%5 == 0 and num%11 == 0  then
+    Print "it is divisible by 5 and 11 ;
+
+else 
+      print "not divisible by zero";
+End
+
+=============================================================
+
+ANS 8.=>
+ALGROTIM:
+Step 1->  START
+Step 2 -> input tr1 ,tr2 ,tr3;
+Step 3-> check sum of tr1 ,tr2 and tr3 is eqal to 180 then valid tringle otherwise invalid tringle;
+Step 5-> retrun 
+step 6->stop
+
+
+PSUEDO:
+Start
+Input num
+If tr1 +tr2 +tr3 == 180  then
+    Print "thet is valid tringle" ;
+
+else 
+      print "not valid tringle";
+End
+
+=============================================================
+
+ANS 9.=>
+ALGROTIM:
+Step 1->  START
+Step 2 -> input num;
+Step 3-> check num is less then zero then multiply (-1) otherwise it is abslout value;
+Step 5-> retrun 
+step 6->stop
+
+
+PSUEDO:
+Start
+Input num
+If num < 0  then
+    Print "num(-1)" ;
+
+else 
+      print "num";
+End
+
+=============================================================
+
+ANS 10.=>
+ALGROTIM:
+Step 1->  START
+Step 2 -> input char;
+Step 3-> check char  between the charter(a ,b ,c ,d ,e....z A ,B ,C........Z) then char is alphabetical otherwise is not alphabetical;
+Step 5-> retrun 
+step 6->stop
+
+
+PSUEDO:
+Start
+Input char
+If char=='a' ,char == 'b' .......char == 'Z'  then
+    Print "alphabetical" ;
+
+else 
+      print "not alpha betical";
+End

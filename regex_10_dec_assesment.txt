@@ -1,0 +1,361 @@
+ANS.1.
+#include<stdio.h>
+
+int main(){
+    int i =1;
+    int sum =0;
+    while(i<=10){
+        
+        sum = sum+i;
+        i++;
+    }
+    printf("%d" ,sum);
+    return 0;
+}
+ANS.2.
+#include<stdio.h>
+
+int main(){
+    int i =1;
+    int sum =0;
+    while(i<=10){
+        if(i%2 == 0){
+            sum = sum+i;
+            
+            }
+            i++;     
+    }
+    printf("%d" ,sum);
+    return 0;
+}
+
+ANS.3.
+#include<stdio.h>
+
+int main(){
+    int i =1;
+    int sum =0;
+    while(i<=10){
+        if(i%2 != 0){
+            sum = sum+i;
+            }
+            i++; 
+  }
+    printf("%d" ,sum);
+    return 0;
+}
+ANS.4.
+#include<stdio.h>
+
+int main(){
+    int num;
+    int count =0;
+    printf("enter a number");
+    scanf("%d" ,&num);
+    
+    while(num>0){
+        num =num/10;
+        count++;
+    }
+    printf("%d" ,count);
+    return 0;
+}
+
+ANS.5.
+#include<stdio.h>
+
+int main(){
+    int num ,rem;
+   
+    int sum = 0;
+    printf("enter a number");
+    scanf("%d" ,&num);
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum*10+rem;
+        num =num/10;
+        
+    }
+    printf("%d" ,sum);
+    return 0;
+}
+ANS.6.
+
+#include<stdio.h>
+
+int main(){
+    int num ,rem;
+    int sum =0;
+    
+    
+    printf("enter a number");
+    scanf("%d" ,&num);
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum+rem;
+        num =num/10;
+        
+    }
+    printf("%d" ,sum);
+    return 0;
+}
+ANS.7.
+#include<stdio.h>
+
+int main(){
+    int num ,rem ,temp;
+    num =12321;
+    int sum =0;
+     temp = num;
+    
+    
+    printf("enter a number");
+    scanf("%d" ,&num);
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum*10+rem;
+        num =num/10;
+        
+    }
+    if(temp == sum){
+    printf("this is the pandlrome numbers");
+    }
+    else{
+        printf("this is not pandlorome number");
+    }
+    return 0;
+}
+
+ANS.8.
+#include<stdio.h>
+int main(){
+    int num , rem ,temp;
+    num =153;
+    int sum =0;
+    temp = num;
+    
+    // printf("enter the number");
+    // scanf("%d" ,&num);
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum+rem*rem*rem;
+        num = num/10;
+    }
+    if(temp == sum){
+        printf("this is the armstrong number");
+    }else{
+        printf("this is not armstrong number");
+    }
+return 0;
+}
+
+ANS.9.
+#include<stdio.h>
+int main(){
+    int num , rem ,temp;
+    num =9;
+    int sum =0;
+    temp = num;
+    
+    // printf("enter the number");
+    // scanf("%d" ,&num);
+    num = num*num;
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum+rem;
+        num = num/10;
+    }
+    if(temp == sum){
+        printf("this is the neon number");
+    }else{
+        printf("this is not neon number");
+    }
+}
+
+ANS.10.
+#include<stdio.h>
+int main(){
+    int num , rem ,temp;
+    
+    int sum =0;
+    temp = num;
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+    
+    
+    while(num>0){
+        rem = num%10;
+        // sum = sum+rem;
+        num = num/10;
+        if(rem%2 == 0){
+            sum = sum*10+rem;
+        }
+    }
+    printf("%d" ,sum);
+    return 0;
+}
+
+ANS.11.
+#include<stdio.h>
+int main(){
+    int num , rem ,temp;
+    
+    int sum =0;
+    temp = num;
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+    
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum*10+rem+1;
+        num = num/10;
+    }
+    
+    printf("%d" ,sum);
+    return 0;
+}
+
+ANS.12.
+#include<stdio.h>
+int main(){
+    int num , rem ,temp;
+    
+    int sum =0;
+    int summ =0;
+    temp = num;
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+    
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum*10+rem+1;
+        num = num/10;
+    }
+    
+    while(sum>0){
+        rem = sum%10;
+        summ = summ*10+rem;
+        sum = sum/10;
+        
+    }
+    printf("%d" ,summ);
+    return 0;
+}
+
+ANS.13.
+#include<stdio.h>
+int main(){
+    char chh ;
+    printf("enter the operatioen word");
+    scanf("%c" ,&chh);
+    if(chh == 'r'){
+    int num ,rem;
+   
+    int sum = 0;
+    printf("enter a number");
+    scanf("%d" ,&num);
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum*10+rem;
+        num =num/10;
+        
+    }
+    printf("%d" ,sum);
+    
+
+    }else if(chh == 'a'){
+    int num , rem ,temp;
+    num =153;
+    int sum =0;
+    temp = num;
+    
+    // printf("enter the number");
+    // scanf("%d" ,&num);
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum+rem*rem*rem;
+        num = num/10;
+    }
+    if(temp == sum){
+        printf("this is the armstrong number");
+    }else{
+        printf("this is not armstrong number");
+    }
+    }else if(chh =='p'){
+        #include<stdio.h>
+
+
+    int num ,rem ,temp;
+    num =12321;
+    int sum =0;
+     temp = num;
+    
+    
+    printf("enter a number");
+    scanf("%d" ,&num);
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum*10+rem;
+        num =num/10;
+        
+    }
+    if(temp == sum){
+    printf("this is the pandlrome numbers");
+    }
+    else{
+        printf("this is not pandlorome number");
+    }
+
+    }else if(chh =='c'){
+         int num;
+        int count =0;
+    printf("enter a number");
+    scanf("%d" ,&num);
+    
+    while(num>0){
+        num =num/10;
+        count++;
+    }
+    printf("%d" ,count);
+        
+    }else if(chh == 's'){
+        int num ,rem;
+    int sum =0;
+    
+    
+    printf("enter a number");
+    scanf("%d" ,&num);
+    
+    while(num>0){
+        rem = num%10;
+        sum = sum+rem;
+        num =num/10;
+        
+    }
+    printf("%d" ,sum);
+    }
+    else{
+        printf("input is not matched");
+    }
+    return 0;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,350 @@
+ANS.1.
+#include <stdio.h>
+
+int main()
+{
+    int a =25;
+    if(a%2 == 0){
+        printf(" %d the number is even " ,a);
+    }else{
+        printf("%d thenumber is the odd" ,a );
+    }
+    
+    
+    
+    
+
+    return 0;
+}
+
+ANS.2.
+#include <stdio.h>
+
+int main()
+{
+    char input ;
+    
+    printf("enter the character");
+    scanf("%c" , &input);
+    
+    
+    if(input  == 'a' || input == 'i' || input == 'o' || input == 'e' || input =='u'){
+        printf("vowel");
+    }else{
+        printf("constant");
+    }
+    
+    
+    
+    
+
+    return 0;
+}
+ANS.3.
+#include <stdio.h>
+
+int main()
+{
+    int input ;
+    
+    printf("enter the number");
+    scanf("%i" , &input);
+    
+    
+    if(input %3 == 0 && input%5 == 0){
+        printf("number is the both divisible 3 and 5");
+    }else{
+        printf("number is the not divisibe both");
+    }
+    
+    
+    
+    
+
+    return 0;
+}
+
+ANS.4.
+#include <stdio.h>
+
+int main()
+{
+    int marks ;
+    
+    printf("enter the student marks");
+    scanf("%i" , &marks);
+    
+    
+    if(marks>90){
+        printf("A grade");
+    }else if(marks>80 && marks<89){
+        printf("B grade");
+    }else if(marks>70 && marks<79){
+        printf("C grade");
+    }else if(marks>60 && marks<69){
+        printf("D grade");
+    }else if( marks<60){
+        printf("Fail");
+    }else{
+        printf("input is not matched");
+    }
+    
+    
+    
+    
+
+    return 0;
+}
+ANS.5.
+#include <stdio.h>
+
+int main()
+{
+    int num ;
+    
+    printf("enter the number");
+    scanf(" %d" ,&num);
+    
+     
+    if(num == 1){
+        printf("sunday");
+    }else if(num == 2){
+        printf("monday");
+    }else if(num == 3){
+        printf("tuesday");
+    }else if(num == 4){
+        printf("wenesday");
+    }else if(num == 5){
+        printf("thursday");
+    }else if(num == 6){
+        printf("firday");
+    }else if(num == 7){
+        printf("saturday");
+    }else{
+        printf("input is not matched");
+    }
+    
+    
+
+    return 0;
+}
+
+
+ANS.6.
+#include <stdio.h>
+
+int main()
+{
+    for(int i =1; i<=10;i++){
+        
+            printf("%d\n" ,2*i);
+        
+    }
+    
+    
+
+    return 0;
+}
+
+ANS.7.
+#include <stdio.h>
+
+int main()
+{
+    int sum =0;
+    for(int i =1; i<=50;i++){
+        sum = sum+i;
+            
+        
+    }
+    printf("%d\n" ,sum);
+    
+    
+
+    return 0;
+}
+ANS.8.
+#include <stdio.h>
+
+int main()
+{
+    int num ;
+    printf("enter the number");
+    scanf("%d" ,&num)
+    for(int i =1; i<=10;i++){
+        printf("%d\n" ,num*i);
+            
+        
+    }
+    
+    
+    
+
+    return 0;
+}
+
+ANS.9.
+#include <stdio.h>
+
+int main()
+{
+    int num ,rem ;
+    int sum =0;
+    printf("enter the number");
+    scanf("%d" ,&num);
+    while(num>0){
+        rem = num%10;
+        sum =sum*10+rem;
+        num = num/10;
+    }
+    printf("%d" ,sum);
+    
+    
+
+    return 0;
+}
+
+
+ANS.10.=========
+#include <stdio.h>
+
+int main()
+{
+    int num ,rem ;
+    int count =0;
+    printf("enter the number");
+    scanf("%d" ,&num);
+    
+     
+    while(num>0){
+        num = num/10;
+        count++;
+    }
+    printf("%d" ,count);
+    
+
+    return 0;
+}
+
+=========
+ANS.11.
+#include <stdio.h>
+
+int main()
+{
+    int num ,rem ;
+    int sum =0;
+    printf("enter the number");
+    scanf("%d" ,&num);
+     int temp = num;
+    while(num>0){
+        rem = num%10;
+        sum =sum+rem*rem*rem;
+        num = num/10;
+    }
+    if(temp == sum){
+        printf("the number is armstring");
+    }else{
+        printf("number is not armstrong");
+    }
+    
+    
+
+    return 0;
+}
+
+ANS.12.
+#include<stdio.h>
+int main()
+{
+    int num ,rem ;
+    int sum =0;
+    printf("enter the number");
+    scanf("%d" ,&num);
+    int temp = num;
+    while(num>0){
+        rem = num%10;
+        sum =sum*10+rem;
+        num = num/10;
+    }
+    if(temp == sum){
+        printf("the number is pailndorme");
+    }else{
+        printf("the number is not pailndrome");
+    }
+    
+    
+
+    return 0;
+}
+
+ANS.13
+#include<stdio.h>
+int main()
+{
+    int num = 432;
+    int rem ;
+    int sum =0;
+    
+
+    while(num>0){
+        rem = num%10;
+        sum =sum+rem;
+        num = num/10;
+    }
+    
+        printf(" sume of the digit is %d " ,sum );
+    
+    
+    
+
+    return 0;
+}
+ANS.14.#include <stdio.h>
+
+int main()
+{
+    int num ,rem ;
+    int sum =0;
+    printf("enter the number");
+    scanf("%d" ,&num);
+    int n_num = num;
+     int temp = num*num;
+    while(temp>0){
+        rem = temp%10;
+        sum =sum+rem;
+        temp = temp/10;
+    }
+    if(n_num == sum){
+        printf("the number is neon");
+    }else{
+        printf("number is not neon");
+    }
+    
+    
+
+    return 0;
+}
+ANS.15.
+#include <stdio.h>
+
+int main()
+{
+    int sum =0;
+     for(int i =1; i<=100; i++){
+         if(i%2==0){
+             sum =sum+i;
+         }
+     }
+    printf("%d" ,sum);
+    
+
+    return 0;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,281 @@
+ANS.1.
+#include<stdio.h>
+int main(){
+    for(int i=45;i<=89;i++){
+        printf("%d\n" ,i);
+    }
+    return 0;
+}
+
+ANS.2.
+#include<stdio.h>
+int main(){
+    for(int i=1;i<=10;i++){
+        printf("%d\n" ,i);
+    }
+    return 0;
+}
+ANS.3.
+#include<stdio.h>
+int main(){
+    for(int i=10;i>=1;i--){
+        printf("%d\n" ,i);
+    }
+    return 0;
+}
+ANS.4.
+#include<stdio.h>
+int main(){
+    for(int i=67;i>=12;i--){
+        printf("%d\n" ,i);
+    }
+    return 0;
+}
+ANS.5.
+#include<stdio.h>
+int main(){
+    for(int i=1;i<=10;i++){
+        if(i%2 == 0){
+          printf("%d\n" ,i);  
+        }
+        
+    }
+    return 0;
+}
+ANS.6.
+#include<stdio.h>
+int main(){
+    for(int i=45;i<=89;i++){
+        if(i%2 == 0){
+          printf("%d\n" ,i);  
+        }
+        
+    }
+    return 0;
+}
+ANS.7.
+#include<stdio.h>
+int main(){
+    for(int i=1;i<=10;i++){
+        if(i%2 != 0){
+          printf("%d\n" ,i);  
+        }
+        
+    }
+    return 0;
+}
+ANS.8.
+#include<stdio.h>
+int main(){
+    for(int i=78;i>=23;i--){
+        if(i%2 != 0){
+          printf("%d\n" ,i);  
+        }
+        
+    }
+    return 0;
+}
+
+ANS.9.
+int main(){
+    int sum =0;
+    for(int i=1;i<=10;i++){
+        sum =sum+i;
+          
+        }
+        printf("%d\n" ,sum);  
+        
+    
+    return 0;
+}
+ANS.10.
+#include<stdio.h>
+int main(){
+    int sum =0;
+    for(int i=1;i<=10;i++){
+        sum =sum+i;
+          
+        }
+        printf("%d\n" ,sum);  
+        
+    
+    return 0;
+ANS.11.
+#include<stdio.h>
+int main(){
+    int sum =0;
+    for(int i=1;i<=10;i++){
+        if(i%2 == 0){
+           sum =sum+i; 
+        }
+        
+          
+        }
+        printf("%d\n" ,sum);  
+        
+    
+    return 0;
+}
+ANS.12.
+#include<stdio.h>
+int main(){
+    int sum =0;
+    for(int i=1;i<=10;i++){
+        if(i%2 != 0){
+           sum =sum+i; 
+        }
+        
+          
+        }
+        printf("%d\n" ,sum);  
+        
+    
+    return 0;
+}
+ANS.13.
+#include<stdio.h>
+int main(){
+    int user_input;
+    printf("enter the number");
+    scanf("%d" ,&user_input);
+    
+    for(int i=1;i<=10;i++){
+        printf("%d\n" ,user_input*i);
+           
+        
+        
+          
+        }
+          
+        
+    
+    return 0;
+}
+ANS.12.
+#include<stdio.h>
+int main(){
+    int num =5; 
+    int factorial=1;
+    
+    
+    
+    for(int i=1;i<=num;i++){
+        factorial = factorial*i;
+    }
+    printf("%d " , factorial);
+    return 0;
+}
+ANS.13.
+#include<stdio.h>
+int main(){
+    int n1 =0;
+    int n2 =1;
+    int n3;
+    printf("%d %d " ,n1 ,n2);
+    
+    
+    for(int i=1;i<=8;i++){
+        n3 =n1 +n2;
+        printf("%d " , n3);
+        n1 =n2;
+        n2 =n3;
+    }
+    return 0;
+}
+}
+
+ANS.14.
+#include<stdio.h>
+int main(){
+    char input;
+    printf("enter  the input variblr");
+    scanf ("%c" ,&input);
+    if(input == 'f'){
+        
+    int num =5; 
+    int factorial=1;
+    for(int i=1;i<=num;i++){
+        factorial = factorial*i;
+    }
+    printf("%d" ,factorial);
+    }
+    else if(input == 'o'){
+        
+    int n1 =0;
+    int n2 =1;
+    int n3;
+    printf("%d %d " ,n1 ,n2);
+    
+    
+    for(int i=1;i<=8;i++){
+        n3 =n1 +n2;
+        printf("%d " , n3);
+        n1 =n2;
+        n2 =n3;
+    }
+
+    
+    }
+    else{
+        printf("input is not matched");
+    }
+    return 0;
+}
+
+ANS.24. DAY 8DEC
+#include <stdio.h>
+
+int main() {
+    float a,b,d,g,c;
+    char q='%';
+    printf("roll no:784\nstudent name: abc\nfather name: ABC\nmother name:abccc\naddress:kota\ncontact:9887409645\n");
+     printf("enetr the marks of Physics, Chemistry and Computer Application\n");
+    scanf("%f %f %f",&a,&b,&c);
+    d= a+b+c;
+    printf ("total marks obtained %f\n",d);
+    g=d/3;
+    printf ("total percentage %f%c\n",g,q);
+    if(g<50){
+        printf("division:Third");
+    }
+    else if(g>=50 && g<60){
+        printf("division:second ");
+    }
+    else if(g<60){
+        printf("division:First");
+    }
+    return 0;
+}
+ANS.25. DAY 8 DEC
+int main() {
+    int holidays;
+    int salary = 50000;
+    
+    printf("enter holidays ");
+    scanf("%d" ,&holidays);
+    if(holidays == 1){
+        salary = 50000;
+    }else if(holidays > 2 && holidays < 5){
+        salary = salary *0.95;
+    }else if(holidays >= 5 && holidays <14){
+        salary = salary *0.90;
+    }else if(holidays == 15){
+        salary = salary *0.50;
+    }else{
+        printf("input is not matched");
+    }
+    printf("\nSalary Details\n");
+    printf("Name: ajay\n");
+    printf("Address: kota\n");
+    printf("Bank Details: 58746921\n");
+    printf("Base Salary:%d\n ", salary);
+    printf("Holidays Taken: %d\n", holidays);
+    return 0;
+}
+
+
+
+
+
+
+

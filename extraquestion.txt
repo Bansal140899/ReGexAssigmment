@@ -1,0 +1,43 @@
+#include<stdio.h>
+int main(){
+    int num ,rem ,first , last;
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+    last = num%10;
+    while(num>0){
+        rem = num%10;
+        first = rem;
+        num = num/10;
+        }
+        printf("%d first number is \n %d is the last number" ,first ,last);
+    
+
+return 0;
+}
+==================================================
+#include<stdio.h>
+int main(){
+    int num ,rem ,first_even , last_even;
+    int sum;
+    
+    printf("enter the number");
+    scanf("%d" ,&num);
+    
+    while(num>0){
+        rem = num%10;
+        if(rem%2 == 0){
+            sum =sum*10+rem;
+        }
+        num = num/10;
+        }
+        first_even = sum%10;
+        while(sum>0){
+            last_even = sum%10;
+            sum = sum/10;
+        }
+        printf("%d first even number is \n %d is the last_even number" ,first_even ,last_even);
+    // printf("%d" ,sum);
+
+return 0;
+}

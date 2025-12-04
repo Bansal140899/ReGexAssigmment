@@ -1,0 +1,665 @@
+question.1 =================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("the value is a :%d" ,a);
+    
+    return 0;
+}
+
+question.2====================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    float a;
+    
+    printf("enter the float vaule: ");
+    scanf("%f" ,&a);
+    printf("the value is a :%f" ,a);
+    
+    return 0;
+}
+
+question.3=======================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    char a;
+    
+    printf("enter the char vaule: ");
+    scanf("%c" ,&a);
+    printf("the char value is a :%c" ,a);
+    
+    return 0;
+}
+question.4==========================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    int sum = a+b;
+    printf("the sum is %i" ,sum);
+    
+    return 0;
+}
+
+question.5==============================================================
+
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    int sub = a-b;
+    printf("the sum is %i" ,sub);
+    
+    return 0;
+}
+question.6==============================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    int multi = a*b;
+    printf("the sum is %i" ,multi);
+    
+    return 0;
+}
+
+question.7==========================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    int divide = a/b;
+    printf("the sum is %i" ,divide);
+    
+    return 0;
+}
+
+question.8==========================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    int sum = a+b;
+    printf("the sum is %i" ,sum);
+    
+    return 0;
+}
+
+question.9==============================================================
+
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    int sub = a-b;
+    printf("the sum is %i" ,sub);
+    
+    return 0;
+}
+question.10==============================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    int multi = a*b;
+    printf("the sum is %i" ,multi);
+    
+    return 0;
+}
+
+question.11============================================
+
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b,c,d,e;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    printf("enter the third vaule: ");
+    scanf("%d" ,&c);
+    printf("enter the forth vaule: ");
+    scanf("%d" ,&d);
+    printf("enter the fifth vaule: ");
+    scanf("%d" ,&e);
+    
+    int result = a+b+c+d+e;
+    printf("the sum is %i" ,result);
+    
+    return 0;
+}
+
+question.12==========================================================
+
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b,c,d;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    printf("enter the third vaule: ");
+    scanf("%d" ,&c);
+    printf("enter the forth vaule: ");
+    scanf("%d" ,&d);
+
+    
+    int result = a+b+c+d;
+    printf("the sum is %i" ,result);
+    
+    return 0;
+}
+
+question.13===========================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    int a ,b,c,d,e;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    printf("enter the third vaule: ");
+    scanf("%d" ,&c);
+    printf("enter the forth vaule: ");
+    scanf("%d" ,&d);
+    printf("enter the fifth vaule: ");
+    scanf("%d" ,&e);
+
+    
+    int result = a*b+c/d-e;
+    printf("the sum is %i" ,result);
+    
+    return 0;
+}
+
+question.14============================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    
+    float a ,b,c;
+    int d;
+    
+    printf("enter the first vaule: ");
+    scanf("%f" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%f" ,&b);
+    printf("enter the third vaule: ");
+    scanf("%f" ,&c);
+    printf("enter the forth vaule: ");
+    scanf("%d" ,&d);
+    
+
+    
+    int result = a*b-c/d;
+    printf("the result is %i" ,result);
+    
+    return 0;
+}
+
+question.15============================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    
+    float a;
+    int b,c;
+    float d ,e;
+    
+    printf("enter the first vaule: ");
+    scanf("%f" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%i" ,&b);
+    printf("enter the third vaule: ");
+    scanf("%i" ,&c);
+    printf("enter the forth vaule: ");
+    scanf("%f" ,&d);
+    printf("enter the fifth vaule: ");
+    scanf("%f" ,&e);
+    
+
+    
+    int result = a*(b-c)/c+d-e;
+    printf("the result is %i" ,result);
+    
+    return 0;
+}
+
+question.16============================================================
+ans.
+#include<stdio.h>
+
+int main(){
+    
+    
+    int c,d;
+    float a ,b,e ,f;
+    
+    printf("enter the first vaule: ");
+    scanf("%f" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%f" ,&b);
+    printf("enter the third vaule: ");
+    scanf("%i" ,&c);
+    printf("enter the forth vaule: ");
+    scanf("%i" ,&d);
+    printf("enter the fifth vaule: ");
+    scanf("%f" ,&e);
+    printf("enter the sixth vaule: ");
+    scanf("%f" ,&f);
+
+    
+    int result = a*b-(c/d)-e+f;
+    printf("the result is %i" ,result);
+    
+    return 0;
+}
+question.17==================================================
+ans.
+#include<stdio.h>
+int main()
+{
+int a ,b,c,d,e;
+    
+    printf("enter the first vaule: ");
+    scanf("%d" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%d" ,&b);
+    printf("enter the third vaule: ");
+    scanf("%d" ,&c);
+    printf("enter the forth vaule: ");
+    scanf("%d" ,&d);
+    printf("enter the fifth vaule: ");
+    scanf("%d" ,&e);
+    
+    int result = a*b+(c-d)/b+e;
+    printf("the sum is %i" ,result);
+    
+    return 0;
+}
+
+question.18=====================================================
+ans.
+#include<stdio.h>
+int main()
+{
+    int f;
+    float a ,b,c ,d,e;
+    
+    printf("enter the first vaule: ");
+    scanf("%f" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%f" ,&b);
+    printf("enter the third vaule: ");
+    scanf("%f" ,&c);
+    printf("enter the forth vaule: ");
+    scanf("%f" ,&d);
+    printf("enter the fifth vaule: ");
+    scanf("%f" ,&e);
+    printf("enter the sixth vaule: ");
+    scanf("%i" ,&f);
+    
+
+    int result = a+b*(b-c)/f+e;
+    printf("the result is %i" ,result);
+    
+    return 0;
+}
+
+question.19================================================
+ans.
+#include<stdio.h>
+
+int main(){
+
+    
+    int f ,g;
+    float a ,b,c ,d,e;
+    
+    printf("enter the first vaule: ");
+    scanf("%f" ,&a);
+    printf("enter the second vaule: ");
+    scanf("%f" ,&b);
+    printf("enter the third vaule: ");
+    scanf("%f" ,&c);
+    printf("enter the forth vaule: ");
+    scanf("%f" ,&d);
+    printf("enter the fifth vaule: ");
+    scanf("%f" ,&e);
+    printf("enter the sixth vaule: ");
+    scanf("%i" ,&f);
+    printf("enter the sixth vaule: ");
+    scanf("%i" ,&g);
+    
+
+    int result = a*b-(c-d)+e-f+g;
+    printf("the result is %i" ,result);
+    
+    return 0;
+  
+}
+
+queation.20write a c program input number and check number is greater than 10 or not ? 
+---------------------------------------------------------------
+ans.
+#include<stdio.h>
+
+int main()
+{
+int num;
+printf("enter the value of the num:");
+scanf("%d" ,&num);
+
+if(num>10){
+printf("the value of the num is greater than 10");
+
+}else{
+printf("the value of the num is not greater than 10");
+}
+return 0;
+}
+
+question.21.==write a c program input number and check number is greater than 67 or not ? 
+=====================================================================
+ans.
+#include<stdio.h>
+
+int main()
+{
+int num;
+printf("enter the value of the num:");
+scanf("%d" ,&num);
+
+if(num>67){
+printf("the value of the num is greater than 67");
+
+}else{
+printf("the value of the num is not greater than 67");
+}
+return 0;
+}
+
+question.22=========write a c program input number and check number is less than 10 or not ? 
+===========================
+ans.
+#include<stdio.h>
+
+int main()
+{
+int num;
+printf("enter the value of the num:");
+scanf("%d" ,&num);
+
+if(num<10){
+printf("the value of the num is lesser than 10");
+
+}else{
+printf("the value of the num is not lesser than 10");
+}
+return 0;
+}
+
+question . 23 ===write a c program input age and check user is eligible for vote or not ? 
+===========================================
+
+ans.
+
+#include<stdio.h>
+
+int main()
+{
+int age;
+printf("enter the your age:");
+scanf("%d" ,&age);
+
+if(age>=18){
+printf("you are elgible for the vote");
+
+}else{
+printf("you are not elgible for the vote");
+}
+return 0;
+}
+
+question.24.===write a c program input two numbers (a and b ) and check which one is maximum ?==
+=========================================================
+
+ans.
+#include<stdio.h>
+
+int main()
+{
+int num1 ,num2;
+printf("please enter the first number:");
+scanf("%d" ,&num1);
+printf("please enter the second number:");
+scanf("%d" ,&num2);
+
+if(num1>num2){
+printf("num1 is the maximum %i" ,num1);
+
+}else{
+printf("num2 is the maximum %i" ,num2);
+}
+return 0;
+}
+
+
+question.25===write a c program input number and check number is even or odd ?==
+=============================
+
+ans.
+#include<stdio.h>
+
+int main()
+{
+int num;
+printf("please enter the first number:");
+scanf("%d" ,&num);
+
+
+if(num%2 == 0){
+printf("the entered number is even");
+
+}else{
+printf("the entered number is odd");
+}
+return 0;
+}
+
+question.26.===write a c program input number and check number is divisible by 9 or not  ?===
+==================================================================
+ans.
+#include<stdio.h>
+
+int main()
+{
+int num;
+printf("please enter the first number:");
+scanf("%d" ,&num);
+
+
+if(num%9 == 0){
+printf("the entered number is divisble by 9");
+
+}else{
+printf("the entered number is not divisble by 9");
+}
+return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

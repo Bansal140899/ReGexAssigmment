@@ -1,0 +1,187 @@
+#include<stdio.h>
+
+int arm_strong();
+int pand_lorme();
+int fact_roial();
+int fibo_nacchi();
+int neon();
+int reve_rse();
+int sum_of_digit();
+int count_of_digt();
+int main(){
+    char a;
+    printf("enter the operation which you want to");
+    scanf("%c" ,&a);
+    if(a == 'a'){
+                 
+                  arm_strong();
+    }else if(a == 'p'){
+               
+        pand_lorme();
+    }else if(a == 'f'){
+                 
+        fact_roial();
+    }else if(a == 'b'){
+                      
+                        fibo_nacchi();
+    }else if(a == 'n'){
+        
+        neon();
+        
+    }else if(a =='r'){
+       
+        reve_rse();
+    }else if(a == 's'){
+       
+        sum_of_digit();
+    } 
+    else if(a =='c'){
+        int num;
+        printf("enter the number");
+        scanf("%d" ,&num);
+        count_of_digt();
+        }
+        else {
+        printf("input is not matched");
+    }
+    
+    
+    
+    return 0;
+}
+ int arm_strong(){
+     int  rem ;
+     int sum = 0;
+     
+     int temp = a;
+     
+     while(a>0){
+         rem = a%10;
+         sum =  sum +rem*rem*rem;
+         a = a/10;
+     }
+     if(sum == temp){
+         printf("the number is the armstrong");
+     }else{
+         printf("the number is not arm strong");
+     }
+ }
+ int pand_lorme(){
+      int num;
+                  printf("enter the numbe");
+                  scanf("%d" ,&num);
+     int  rem ;
+     int sum = 0;
+     
+     int temp = a;
+     while(a>0){
+         rem = a%10;
+         sum = sum*10 +rem;
+         a= a/10;
+     }
+     if(sum == temp){
+         printf("the number is paildrome number");
+     }else{
+         printf("the number is not pailrndrome");
+     }
+     
+ }
+ int fact_roial(){
+      int num;
+                  printf("enter the numbe");
+                  scanf("%d" ,&num);
+    
+     int fact = 1;
+     
+     for(int i =a; a>=1;a--){
+         fact = fact*a;
+     }
+     printf("this the factorial of this number %d" ,fact);
+     
+ }
+ 
+ int fibo_nacchi(){
+       int num;
+                        int num1 =0;
+                        int num2 =1;
+                        int num3;
+                        printf("enter the number the for the find fibbo nachi serioes");
+                        scanf("%d" ,&num);
+                        printf("%d %d " ,num1 ,num2);
+   
+     
+     while(a>0){
+     
+     d = b+c;
+     b= c;
+     c = d;
+     a--;
+     printf("%d " ,d);
+     
+ }
+ }
+ int neon(){
+     int num;
+        printf("enter the number ");
+        scanf("%d" ,&num);
+     int rem ,temp;
+     int sum = 0;
+     temp = a*a;
+     
+     while(temp>0){
+         rem = temp%10;
+         sum = sum +rem;
+         temp = temp/10;
+     }
+     if(sum == a){
+         printf("this is the neon number");
+         
+     }else{
+         printf("this is not neon number");
+     }
+ }
+ int reve_rse(){
+      int num;
+        printf("enter the number");
+        scanf("%d" ,&num);
+        
+     int rem ;
+     int sum = 0;
+    
+     int temp = a;
+     while(a>0){
+         rem = a%10;
+         sum = sum*10 +rem;
+         a = a/10;
+     }
+     printf("you reverse number is %d" ,sum);
+     
+ }
+ int sum_of_digit(){
+      int num;
+        printf("enter the number");
+        scanf("%d" , &num);
+     int  rem ;
+     int sum = 0;
+    
+     int temp = a;
+     while(a>0){
+         rem = a%10;
+         sum = sum +rem;
+         a = a/10;
+     }
+     printf("the sum of digit is %d" ,sum);
+     
+ }
+ int count_of_digt(){
+     
+     int count =0;
+     
+     
+     while(a>0){
+        
+         a = a/10;
+         count++;
+     }
+     printf("the number of digit is %d" ,count);
+ }

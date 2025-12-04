@@ -1,0 +1,400 @@
+ans.1.================================
+ANS.2.===================================
+import java.util.*;
+
+public class question2 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the month:-");
+        int num = sc.nextInt();
+
+        if(num<=12){
+            if(num>=3 && num<=5){
+                System.out.println("Spring");
+            }else if(num>=6 && num<=8){
+                System.out.println("Summer");
+            }else if(num>=9 && num<=11){
+                System.out.println("Autumn");
+            }else if(num<=2 || num==12){
+                System.out.println("Winter");
+            }
+        }else{
+            System.out.println("envalid month");
+        }
+    }
+}
+
+ANS.3.========================================================
+public class question3 {
+    public static int sum(int x  ,int y){
+        int sum = x + y;
+        return sum;
+    }
+    public static void main(String[] args) {
+       int result =  sum(5 ,6);
+        System.out.println(result);
+    }
+}
+ANS.4 ================================================================
+public class question4 {
+    public static String odd_even(int x){
+        if(x % 2 == 0){
+            return "even";
+        }else{
+            return "odd";
+        }
+    }
+    public static void main(String[] args) {
+        System.out.println(odd_even(5));
+
+    }
+}
+
+ANS.5===================================================
+public class question5 {
+    public static int fact(int x){
+        int fact = 1;
+        for(int i =1; i<=x; i++){
+             fact = fact*i;
+        }
+        return fact;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(fact(10));
+    }
+
+}
+
+ANS.6.=====================================================
+public class question6 {
+    public static int pow(int x ,int y){
+        int res =1;
+        for(int i =1; i<=y; i++){
+            res = res*x;
+        }
+
+        return res;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(pow(2 ,3));
+    }
+}
+
+ANS.7.===================================================
+public class question7 {
+    public static void fib(int x){
+        int f0 = 0 , f1 = 1;
+        int f2;
+        System.out.print(f0 + " " + f1 +" ");
+        for(int i = 3; i<=x; i++){
+            f2 = f0 + f1;
+            System.out.print(f2+ " ");
+            f0 = f1;
+            f1= f2;
+
+
+        }
+        return ;
+    }
+
+    public static void main(String[] args) {
+        fib(7);
+    }
+}
+ANS.8.=========================================================
+public class question8 {
+    public static String pailndrome(int x){
+        int sum =0;
+        int rem;
+        int temp = x;
+        while(temp>0){
+            rem = temp%10;
+            sum = sum*10+rem;
+            temp = temp/10;
+
+        }
+        if(x == sum){
+            return "is pailndroome";
+        }else{
+            return "is not pailndrom";
+
+        }
+    }
+    public static void swap(int num1 , int num2){
+        int temp;
+        System.out.println("before swaping" + num1 + "and" + num2);
+        temp =num1;
+        num1= num2;
+        num2 = temp;
+        System.out.println("after swapping" + num1 + "and" + num2);
+        return ;
+    }
+    public static void main(String[] args) {
+        System.out.println(pailndrome(12231));
+        swap(5 ,7);
+    }
+}
+ANS.9 and 11.===============================================================
+class Person{
+    String name;
+    int age;
+    Person(){
+        System.out.println("constructed is called");
+    }
+}
+public class question9 {
+    public static void main(String[] args) {
+
+
+        Person p1 = new Person();
+
+    }
+}
+
+ANS.10.===============================================================
+ class Studen{
+    int id;
+    int age;
+
+    Studen(int id ,int age){
+        this.id = id;
+        this.age =age;
+    }
+
+    void sayhi(){
+        System.out.print("this is my id " + this.id + " and my age " + this.age);
+    }
+ }
+public class question10 {
+    public static void main(String[] args) {
+        Studen s1= new Studen(23 ,6);
+        s1.sayhi();
+    }
+}
+
+ANS.12 ================================================================
+import java.util.Scanner;
+
+public class question12 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter you phy marks");
+        int phy = sc.nextInt();
+        System.out.println("enter you chem marks");
+        int chem = sc.nextInt();
+        System.out.println("enter you math marks");
+        int math = sc.nextInt();
+        System.out.println("enter you englis marks");
+        int eng = sc.nextInt();
+        System.out.println("enter you hind marks");
+        int hindi = sc.nextInt();
+
+        int percntage = (phy + chem + math + eng + hindi) / 5;
+
+        if (percntage < 25) {
+            System.out.println("grade -F");
+        } else if (percntage >= 25 && percntage <= 45) {
+            System.out.println("grade - E");
+        } else if (percntage > 45 && percntage <= 50) {
+            System.out.println("grade - D");
+        } else if (percntage > 50 && percntage <= 60) {
+            System.out.println("grade - C");
+        } else if (percntage > 60 && percntage <= 80) {
+            System.out.println("grade - B");
+        } else if (percntage > 80) {
+            System.out.println("grade - A");
+        }
+
+
+    }
+}
+
+ANS.13.==============================================================
+import java.util.*;
+public class question13 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int roll_num = sc.nextInt();
+        String name = "abc" ,fname = "ABC" ,Lname = "DEF" ,address = "kota raj" ;
+        int contact = 9847373;
+        if(roll_num == 784){
+            System.out.println("studen name" + name);
+            System.out.println("fname" + fname);
+            System.out.println("lname" + Lname);
+            System.out.println("address" + address);
+            System.out.println("contact" + contact);
+            System.out.println("enter you phy marks");
+            int phy = sc.nextInt();
+            System.out.println("enter you chem marks");
+            int chem = sc.nextInt();
+            System.out.println("enter you com applaction marks");
+            int ca = sc.nextInt();
+
+            int percntage = (phy + chem +ca) /3;
+
+            System.out.println("total marks" + (phy + chem +ca));
+            System.out.println("percntage" + percntage);
+            if (percntage < 25) {
+                System.out.println("grade -F");
+            } else if (percntage >= 25 && percntage <= 45) {
+                System.out.println("grade - E");
+            } else if (percntage > 45 && percntage <= 50) {
+                System.out.println("grade - D");
+            } else if (percntage > 50 && percntage <= 60) {
+                System.out.println("grade - C");
+            } else if (percntage > 60 && percntage <= 80) {
+                System.out.println("grade - B");
+            } else if (percntage > 80) {
+                System.out.println("grade - A");
+            }
+
+
+
+
+        }
+
+
+
+    }
+}
+ANS.14.===================================================
+QUESTION IS atha h lekin long h  islilye skip kr diya;
+ANS.15.=======================================================
+public class question15 {
+    public static void main(String[] args) {
+        for(int i =1; i<=5; i++){
+            for(int j =5; j>=1; j--){
+                if(j<=i){
+                    System.out.print(i +" ");
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+ANS.16.============================================================
+public class question16 {
+    public static void main(String[] args) {
+        for(int i=1;  i<=6;  i++){
+            for(int j =1; j<=6; j++){
+                if(j<=i){
+                    if((i+j)%2== 0){
+                        System.out.print("1");
+                    }else{
+                        System.out.print("0");
+                    }
+                }else{
+                    System.out.print(" ");
+                }
+
+            }
+            System.out.println();
+        }
+    }
+}
+ANS.17.=============================================================
+import java.util.*;
+
+public class question17 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter your salary");
+        int salary = sc.nextInt();
+        System.out.println("enter the perfomance appraisal rating");
+        float rating = sc.nextFloat();
+
+        if(rating>=1 && rating<=3){
+            salary = (salary * 110)/100;
+            System.out.println("your salary " + salary);
+        }else if(rating>=3.1 && rating<=4.0){
+            salary = (salary * 125)/100;
+            System.out.println("your salary" + salary);
+
+        }else if(rating>=4.1 && rating<=5.0){
+            salary = (salary * 130)/100;
+            System.out.println("your salary" + salary);
+
+        }else if(rating>=4.1 && rating<=5.0){
+            salary = (salary * 130)/100;
+            System.out.println("your salary" + salary);
+
+        }else{
+            System.out.println("invalid rating");
+        }
+    }
+}
+ANS.18.========================================================
+public class question18 {
+    public static void main(String[] args) {
+        for(int i =1; i<=5;i++){
+            for(int j =5; j>=1; j--){
+                if(j<=i){
+                    System.out.print("*");
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            for(int k =2; k<=5;k++){
+                if(k<=i){
+                    System.out.print("*");
+                }
+            }
+            System.out.println();
+        }
+        for(int i =4; i>=1;i--){
+            for(int j =5; j>=1; j--){
+                if(j<=i){
+                    System.out.print("*");
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            for(int k =2; k<=5;k++){
+                if(k<=i){
+                    System.out.print("*");
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+ANS.19.===========================================================
+public class question19 {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 5; i++) {
+            for (int j = 5; j >= 1; j--) {
+                if (j <= i) {
+                    System.out.print("*");
+                } else {
+                    System.out.print(" ");
+                }
+            }
+            for (int k = 2; k <= 5; k++) {
+                if (k <= i) {
+                    System.out.print("*");
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+ANS.20.===========================================================
+public class question20 {
+    public static void main(String[] args) {
+        for(int i =1; i<=5;i++){
+            int temp = i;
+            for(int j =1; j<=5; j++){
+
+                System.out.print(temp + " ");
+                temp += 5;
+            }
+            System.out.println();
+        }
+    }
+}
+
+

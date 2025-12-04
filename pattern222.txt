@@ -1,0 +1,578 @@
+public class pattern2 {
+    public static void main(String[] args) {
+        int n = 4;
+        System.out.println("// paternnnnnnnnnn 1");
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(j);
+            }
+            System.out.println();
+        }
+
+        System.out.println("// paternnnnnnnnnn 2");
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(i);
+            }
+            System.out.println();
+        }
+
+        System.out.println("// paternnnnnnnnnn 3");
+        for (int i = n; i >= 1; i--) {
+            for (int j = n; j >= i; j--) {
+                System.out.print(i);
+            }
+            System.out.println();
+        }
+
+        System.out.println("// paternnnnnnnnnn 4");
+        int num = 1;
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(num);
+                num += 1;
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 5");
+        int num1 = n * (n + 1) / 2;
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(num1 + " ");
+                num1 -= 1;
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 6");
+        int num2 = 1;
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(2 * num2 - 1 + " ");
+                num2 += 1;
+            }
+            System.out.println();
+        }
+
+        System.out.println("// paternnnnnnnnnn 7");
+        int num3 = n * (n + 1) / 2;
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(2 * num3 - 1 + " ");
+                num3 += 1;
+            }
+            System.out.println();
+        }
+
+        System.out.println("// paternnnnnnnnnn 8");
+        int num4 = 1;
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(2 * num4 + " ");
+                num4 += 1;
+            }
+            System.out.println();
+        }
+
+
+        System.out.println("// paternnnnnnnnnn 9");
+        int num5 = n*(n+1)/2;
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(2 * num5 + " ");
+                num5 += 1;
+            }
+            System.out.println();
+        }
+        System.out.println("this is the second line pf the part //////////////////////////////////////////");
+        System.out.println("// paternnnnnnnnnn 10");
+
+
+        for (int i = n; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+
+
+
+        System.out.println("// paternnnnnnnnnn 11");
+
+        for (int i = 1; i <= n; i++) {
+            for (int j = i; j <= n; j++) {
+                System.out.print(i + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 12");
+
+        for (int i = n; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(i + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 13");
+        int num6 = 1;
+
+        for (int i = n; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(num6 + " ");
+                num6 += 1;
+
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 14");
+        int num7 = n*(n+1)/2;
+
+        for (int i = n; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(num7 + " ");
+                num7 -= 1;
+
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 15");
+        int num8 = 1;
+
+        for (int i = n; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(2 * num8 - 1 + " ");
+                num8 += 1;
+
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 16");
+        int num9= n*(n+1)/2;
+
+        for(int i = n; i>=1;i--){
+            for(int j = 1;j<=i;j++){
+                System.out.print(2*num9-1 +" ");
+                num9-=1;
+
+            }
+            System.out.println();
+        }
+
+        System.out.println("// paternnnnnnnnnn 17");
+        int num10 = 1;
+
+        for (int i = n; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(2 * num10 + " ");
+                num10 += 1;
+
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 18");
+        int num11 = n*(n+1)/2;
+
+        for (int i = n; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(2 * num11 + " ");
+                num11 -= 1;
+
+            }
+            System.out.println();
+        }
+
+
+        System.out.println("// paternnnnnnnnnn 19");
+        for(int i =1; i<=4; i++){
+            for(int j =4;j>=1;j--){
+                if(j<=i){
+                    System.out.print(j);
+
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println("");
+
+        }
+
+        System.out.println("// paternnnnnnnnnn 20");
+        for (int i = 1; i <= n; i++) {
+//            for (int k = i; k <= n - 1; k++) {
+//                System.out.print(" ");
+//            }
+            for (int j = n; j >= 1; j--) {
+                if(j<=i){
+                    System.out.print(i);
+                }else{
+                    System.out.print(" ");
+                }
+
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 21");
+        for (int i = n; i >= 1; i--) {
+
+            for (int j = 1; j <= n; j++) {
+                if(j>=i){
+                    System.out.print(i);
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 22");
+        int number = 1;
+        for (int i = n; i >= 1; i--) {
+            for (int j = 1; j <= n; j++) {
+                if(j>=i) {
+                    System.out.print(number);
+                    number += 1;
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 23");
+        int number1 = 10;
+        for (int i = n; i >= 1; i--) {
+
+            for (int j = 1; j <= n; j++) {
+                if(j>=i) {
+                    System.out.print(number1);
+                    number1 -= 1;
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 24");
+        int number2 = 1;
+        for (int i = n; i >= 1; i--) {
+
+            for (int j = 1; j <= n; j++) {
+                if (j >= i) {
+                    System.out.print(number2 * 2 - 1);
+                    number2 += 1;
+                } else {
+                    System.out.print(" ");
+                }
+
+            }
+            System.out.println();
+        }
+
+        System.out.println("// paternnnnnnnnnn 25");
+        int number3 =n*(n+1)/2;
+        for(int i = n; i>=1;i--){
+            for(int k =i; k>1;k--){
+                System.out.print(" ");
+            }
+            for(int j = 1;j<=n;j++){
+                if(j>=i) {
+                    System.out.print(number3 * 2 - 1 + " ");
+                    number3 -= 1;
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+        System.out.println("// paternnnnnnnnnn 26");
+        int number4 = 1;
+        for (int i = n; i >= 1; i--) {
+
+            for (int j = 1; j <= n; j++) {
+                if(j>=i) {
+                    System.out.print(number4 * 2 + " ");
+                    number4 += 1;
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+
+        System.out.println("// paternnnnnnnnnn 27");
+        int numbe = n*(n+1)/2;
+        for (int i = n; i >= 1; i--) {
+
+            for (int j = 1; j <= n; j++) {
+                if(j>=i) {
+                    System.out.print(numbe * 2 + " ");
+                    numbe -= 1;
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+        System.out.println("new line ////////////// new line /////////////new line ////////////////////");
+
+        System.out.println("// paternnnnnnnnnn 28");
+        for (int i = n; i >= 1; i--) {
+            int j = 1;
+            for (int k = n; k >= 1; k--) {
+                if(k<=i){
+                    System.out.print(j);
+                    j++;
+                }else{
+                    System.out.print(" ");
+                }
+
+
+            }
+            System.out.println();
+
+        }
+        System.out.println("// paternnnnnnnnnn 29");
+
+        for (int i = 1; i <= 4; i++) {
+            for (int k = 1; k<=4; k++) {
+                if(k>=i){
+                    System.out.print(i);
+
+                }else{
+                    System.out.print(" ");
+                }
+
+
+            }
+            System.out.println();
+
+        }
+        System.out.println("// paternnnnnnnnnn 30");
+        for (int i = 4; i>= 1; i--) {
+            for (int k = 4; k>=1; k--) {
+                if(k<=i){
+                    System.out.print(i);
+
+                }else{
+                    System.out.print(" ");
+                }
+
+
+            }
+            System.out.println();
+
+        }
+        System.out.println("// paternnnnnnnnnn 31");
+        int numberr =1;
+        for (int i = 4; i>= 1; i--) {
+            for (int k = 4; k>=1; k--) {
+                if(k<=i){
+                    System.out.print(numberr);
+                    numberr+=1;
+
+                }else{
+                    System.out.print(" ");
+                }
+
+
+            }
+            System.out.println();
+
+        }
+        System.out.println("// paternnnnnnnnnn 32");
+       int numberr1 =n*(n+1)/2;
+        for (int i = 4; i>= 1; i--) {
+            for (int k = 4; k>=1; k--) {
+                if(k<=i){
+                    System.out.print(numberr1);
+                    numberr1-=1;
+
+                }else{
+                    System.out.print(" ");
+                }
+
+
+            }
+            System.out.println();
+
+        }
+
+        System.out.println("// paternnnnnnnnnn 33");
+        int numberr2 =1;
+        for (int i = 4; i>= 1; i--) {
+            for (int k = 4; k>=1; k--) {
+                if(k<=i){
+                    System.out.print(numberr2 *2-1);
+                    numberr2++;
+
+                }else{
+                    System.out.print(" ");
+                }
+
+
+            }
+            System.out.println();
+
+        }
+
+        System.out.println("// paternnnnnnnnnn 34");
+        int numberr3 =n*(n+1)/2;
+        for (int i = 4; i>= 1; i--) {
+            for (int k = 4; k>=1; k--) {
+                if(k<=i){
+                    System.out.print(numberr3 *2-1);
+                    numberr3--;
+
+                }else{
+                    System.out.print(" ");
+                }
+
+
+            }
+            System.out.println();
+
+        }
+        System.out.println("// paternnnnnnnnnn 35");
+        int numberr4 =1;
+        for (int i = 4; i>= 1; i--) {
+            for (int k = 4; k>=1; k--) {
+                if(k<=i){
+                    System.out.print(numberr4*2);
+                    numberr4++;
+
+                }else{
+                    System.out.print(" ");
+                }
+
+
+            }
+            System.out.println();
+
+        }
+
+        System.out.println("// paternnnnnnnnnn 36");
+        int numberr5 =n*(n+1)/2;
+        for (int i = 4; i>= 1; i--) {
+            for (int k = 4; k>=1; k--) {
+                if(k<=i){
+                    System.out.print(numberr5*2);
+                    numberr5--;
+
+                }else{
+                    System.out.print(" ");
+                }
+
+
+            }
+            System.out.println();
+
+        }
+
+
+    }}
+
+solution.2.============================================================================================================
+public class butter {
+    public static void main(String[] args) {
+        int n =1;
+      for(int i =1; i<=4;i++){
+
+          for(int j =1;j<=4;j++){
+              if(j<=i) {
+                  System.out.print("*");
+                  n++;
+              }else{
+                  System.out.print(" ");
+              }
+          }
+          for(int j =4; j>=1;j--){
+              if(j<=i) {
+                  System.out.print("*" +
+                          "");
+                  n++;
+              }else{
+                  System.out.print(" ");
+              }
+          }
+          System.out.println();
+      }
+        for(int i =4; i>=1;i--){
+            for(int j =1;j<=4;j++){
+                if(j<=i) {
+                    System.out.print("*");
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            for(int j =4; j>=1;j--){
+                if(j<=i) {
+                    System.out.print("*");
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+
+SOLUTION.3.=================================================================================================================================
+public class hollobutter {
+    public static void main(String[] args) {
+        int n =1;
+        for(int i =1; i<=4;i++){
+
+            for(int j =1;j<=4;j++){
+                if(j<=i) {
+                    if(j==2 && i==3){
+                        System.out.print(" ");
+                    }else {
+                        System.out.print("*");
+                        n++;
+                    }
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            for(int j =4; j>=1;j--){
+                if(j<=i) {
+                    if(j == 2 && i==3) {
+                        System.out.print(" ");
+                    }else {
+                        System.out.print("*");
+                        n++;
+                    }
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+        for(int i =4; i>=1;i--){
+            for(int j =1;j<=4;j++){
+                if(j<=i) {
+                    if(i==3 && j == 2){
+                        System.out.print(" ");
+                    }else {
+                        System.out.print("*");
+                        n++;
+                    }
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            for(int j =4; j>=1;j--){
+                if(j<=i) {
+                    if(i==3 && j == 2){
+                        System.out.print(" ");
+                    }else {
+
+
+                        System.out.print("*");
+                        n++;
+                    }
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+    }
+}

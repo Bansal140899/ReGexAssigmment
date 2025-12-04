@@ -1,0 +1,592 @@
+ANS.1.
+
+#include <stdio.h>
+
+int main()
+{
+    for(int i =1; i<=5; i++){
+        for(int j =1;j <=i;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+ANS.2.
+
+#include <stdio.h>
+
+int main()
+{
+    for(int i =1; i<=5; i++){
+        for(int j =i;j <=5;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+ANS.3.
+
+#include <stdio.h>
+
+int main()
+{
+    for(int i =1; i<=5; i++){
+        for(int j =1;j <=i;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+    for(int i =1;i<=5;i++){
+        for(int j =i;j<=5;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+ANS.4.
+
+#include <stdio.h>
+
+int main()
+{
+    for(int i =1; i<=5; i++){
+        for(int j =i;j <=5;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+    for(int i =1;i<=5;i++){
+        for(int j =1;j<=i;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+ANS.5.
+
+#include <stdio.h>
+
+int main()
+{
+    
+    for(int i =1;i<=5;i++){
+        for(int j =1;j<=i;j++){
+            printf("%d" ,j);
+        }
+        printf("\n");
+    
+}
+    return 0;
+}
+
+ANS.6.
+
+#include <stdio.h>
+
+int main()
+{
+    
+    for(int i =1;i<=5;i++){
+        for(int j =1;j<=i;j++){
+            printf("%d" ,i);
+        }
+        printf("\n");
+    
+}
+    return 0;
+}
+
+ANS.6.
+
+#include <stdio.h>
+
+int main()
+{
+    
+    for(int i =1;i<=5;i++){
+        for(int j =1;j<=i;j++){
+            printf("%d" ,j%2);
+        }
+        printf("\n");
+    
+}
+    return 0;
+}
+
+ANS.7.
+
+#include <stdio.h>
+
+int main()
+{
+    
+    for(int i =1;i<=6;i++){
+        for(int j =1;j<=i;j++){
+            
+            printf("%d" ,i%2);
+        }
+        printf("\n");
+    
+}
+    return 0;
+}
+ANS.8.
+#include <stdio.h>
+
+int main()
+{
+    int num =0;
+    for(int i =1;i<=4;i++){
+        for(int j =1;j<=i;j++){
+            num = num+1;IF
+            printf(" %d" ,num);
+        }
+        printf("\n");
+    
+}
+    return 0;
+}
+ANS.9.
+
+#include <stdio.h>
+
+int main()
+{
+    int num =0;
+    for(int i =1;i<=4;i++){
+        for(int j =1;j<=i;j++){
+            num = num+1;;
+            printf(" %d" ,num%2);
+        }
+        printf("\n");
+    
+}
+    return 0;
+}
+ANS.10.
+====================
+============
+ANS.11.
+#include<stdio.h>
+int main(){
+    for(int i=1; i<=3; i++){
+        for(int j =1; j<=i; j++){
+            printf("%d" ,i*i);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+ANS.12.
+#include<stdio.h>
+int main(){
+    for(int i=1; i<=5; i++){
+        for(int j =1; j<=5; j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+    return 0;
+}
+
+ANS.13.
+#include<stdio.h>
+int main(){
+    for(int i=1; i<=5; i++){
+        for(int j =1; j<=5; j++){
+            printf("%d" ,j);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+ANS.14
+#include<stdio.h>
+int main(){
+    for(int i=1; i<=5; i++){
+        for(int j =1; j<=5; j++){
+            printf("%d" ,i);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+ANS.15.
+#include<stdio.h>
+int main(){
+    for(int i=1; i<=5; i++){
+        for(int j =1; j<=5; j++){
+            printf("%d" ,i%2);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+ANS.16.
+#include<stdio.h>
+int main(){
+    for(int i=1; i<=5; i++){
+        for(int j =1; j<=5; j++){
+            printf("%d" ,j%2);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+ANS.17.
+#include<stdio.h>
+int main(){
+    int num =1;
+    
+    for(int i=1; i<=5; i++){
+        for(int j =1; j<=5; j++){
+            printf(" %d" ,num++);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+ANS.18.
++=========================================
+==========================
+ANS.19.
+#include<stdio.h>
+int main(){
+    int num =1;
+    
+    for(int i=1; i<=5; i++){
+        for(int k =i; k<=4; k++){
+            printf(" ");
+        }
+        for(int j =1; j<=i; j++){
+            
+            printf("*");
+        }
+        printf("\n");
+    }
+    return 0;
+}
+ANS.20.
+#include<stdio.h>
+int main(){
+    int num =1;
+    
+    for(int i=1; i<=5; i++){
+        for(int k =2; k<=i; k++){
+            printf(" ");
+        }
+        for(int j =i; j<=5; j++){
+            
+            printf("*");
+        }
+        printf("\n");
+    }
+    return 0;
+}
+ANS.21.
+#include<stdio.h>
+int main(){
+    for(int i =1; i<=5;i++){
+        for(int k =i; k<=4;k++){
+            printf(" ");
+        }
+        for(int j =1;j<=i;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+    
+    for(int i=1; i<=5; i++){
+        for(int k =2; k<=i; k++){
+            printf(" ");
+        }
+        for(int j =i; j<=5; j++){
+            
+            printf("*");
+        }
+        printf("\n");
+    }
+    return 0;
+}
+
+ANS.22.
+#include<stdio.h>
+int main(){
+    for(int i=1; i<=5; i++){
+        for(int k =2; k<=i; k++){
+            printf(" ");
+        }
+        for(int j =i; j<=5; j++){
+            
+            printf("*");
+        }
+        printf("\n");
+    }
+    for(int i =1; i<=5;i++){
+        for(int k =i; k<=4;k++){
+            printf(" ");
+        }
+        for(int j =1;j<=i;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+    
+    
+    return 0;
+}
+ANS.23.
+#include<stdio.h>
+int main(){
+    
+   for(int i =1;i<=5;i++){
+       for(int k =i;k<=4; k++){
+           printf(" ");
+       }
+       for(int j = 1; j<=i;j++){
+           printf(" *");
+       }
+       printf("\n");
+   }
+    
+    return 0;
+}
+ANS.24.
+#include<stdio.h>
+int main(){
+    
+   for(int i =1;i<=5;i++){
+       for(int k =2;k<=i; k++){
+           printf(" ");
+       }
+       for(int j = i; j<=5;j++){
+           printf(" *");
+       }
+       printf("\n");
+   }
+    
+    return 0;
+}
+
+ANS.25.
+#include<stdio.h>
+int main(){
+    for(int i=1; i<=5;i++){
+        for(int k =2; k<=i;k++){
+            printf(" ");
+        }
+        for(int j = i;j<=5;j++){
+            printf(" *");
+        }
+        printf("\n");
+    }
+    
+   for(int i =1;i<=5;i++){
+       for(int k =i;k<=4; k++){
+           printf(" ");
+       }
+       for(int j = 1; j<=i;j++){
+           printf(" *");
+       }
+       printf("\n");
+   }
+    
+    return 0;
+}
+ANS.26.
+#include<stdio.h>
+int main(){
+    for(int i =1; i<=5; i++){
+        for(int j =i;j<=4;j++){
+            printf(" ");
+        }
+        for(int k =1;k<=i;k++){
+            printf(" *");
+        }
+        printf("\n");
+    }
+    
+    for(int i=1; i<=5;i++){
+        for(int k =2; k<=i;k++){
+            printf(" ");
+        }
+        for(int j = i;j<=5;j++){
+            printf(" *");
+        }
+        printf("\n");
+    }
+    
+   
+    return 0;
+}
+ANS.27.
+#include<stdio.h>
+int main(){
+  for(int i =1; i<=5; i++){
+      for(int k =i; k<=4; k++){
+          printf(" ");
+      }
+      for(int j =1 ; j<=i; j++){
+          printf(" %d" ,j);
+      }
+      printf("\n");
+  }
+   
+    return 0;
+}
+ANS.28.
+#include<stdio.h>
+int main(){
+  for(int i =1; i<=5; i++){
+      for(int k =i; k<=4; k++){
+          printf("#");
+      }
+      for(int j =1 ; j<=i; j++){
+          printf("*");
+      }
+      printf("\n");
+  }
+   
+    return 0;
+}
+
+ANS.29.
+#include<stdio.h>
+int main(){
+  for(int i =1; i<=5; i++){
+      for(int k =2; k<=i; k++){
+          printf("#");
+      }for(int j =i; j<=5; j++){
+          printf("*");
+      }
+      printf("\n");
+  }
+   
+    return 0;
+}
+
+ANS.30.
+#include<stdio.h>
+int main(){
+  for(int i =1; i<=5; i++){
+      for(int k =2; k<=i; k++){
+          printf("#");
+      }for(int j =i; j<=5; j++){
+          printf("*");
+      }
+      printf("\n");
+  }
+  for(int i = 1; i<=5; i++){
+      for(int k =i; k<=4; k++){
+          printf("#");
+      }
+      for(int j =1; j<=i; j++){
+          printf("*");
+      }
+      printf("\n");
+  }
+   
+    return 0;
+}
+
+ANS.31.
+#include<stdio.h>
+int main(){
+  
+  for(int i = 1; i<=5; i++){
+      for(int k =4; k>=i; k--){
+          printf("%d" ,k);
+      }
+      for(int j =1; j<=i; j++){
+          printf("*");
+      }
+      printf("\n");
+  }
+   
+    return 0;
+}
+
+ANS.32.
+#include<stdio.h>
+int main(){
+  
+  for(int i =1; i<=5; i++){
+      for(int k =1; k<=i-1; k++){
+          printf("%d" ,k);
+      }
+      for(int j =i; j<=5;j++){
+          printf("*");
+      }
+      printf("\n");
+  }
+   
+    return 0;
+}
+ANS.33.
+#include<stdio.h>
+int main(){
+  
+  for(int i =1; i<=5; i++){
+      for(int k =4; k>=i;k--){
+          printf(" ");
+      }
+      for(int j =1; j<=i ;j++){
+          printf("%d" ,j);
+      }
+      printf("\n");
+  }
+   
+    return 0;
+}
+
+ANS.34.
+#include<stdio.h>
+int main(){
+  
+  for(int i =5; i>=1; i--){
+      for(int k =i; k>=1;k--){
+          printf(" ");
+      }
+      for(int j =5; j>=i ;j--){
+          printf("%d" ,j);
+      }
+      printf("\n");
+  }
+   
+    return 0;
+}
+ANS.35.
+===============================
+================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

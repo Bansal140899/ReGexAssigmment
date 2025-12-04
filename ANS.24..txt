@@ -1,0 +1,49 @@
+ANS.24.
+#include<stdio.h>
+
+int main(){
+//     Test Data :
+// Input the Roll Number of the student :784
+// student name : 
+// fname:
+// mname:
+// address:
+// contact:
+// Input the marks of Physics, Chemistry and Computer Application : 70 80 90
+// total: 
+// precentage : % 
+// division:
+   
+    int Roll_number ,contact, physics ,chemstary ,computer_application , total ,percntage ;
+    char student_name, fname ,mname ,addres , division[20];
+    printf("enter the student details");
+    // scanf("roll_number %d" ,&Roll_number);
+    scanf("stdent_name %c" ,&student_name);
+    scanf("father_name %c" ,&fname);
+    scanf("mother_name %c" ,&mname);
+    scanf("address %c" ,&addres);
+    scanf("contact %d" ,&contact);
+    
+    printf("enter the  student marks deatils");
+    scanf("physics :%d chemeatsry :%d computer application :%d" ,&physics ,&chemstary ,&computer_application);
+     total = physics+chemstary+computer_application;
+     percntage = (total/300)*100;
+     if(total<40){
+         sprintf(division, "Third Division");
+     }else if(total < 50){
+      sprintf(division, "Second Division");
+    }else if(total < 60){
+    sprintf(division, "Third Division");
+    }else{
+        sprintf(division, "Fail");
+    }
+    
+    printf("TEST DATA");
+    printf("student_rollno :%d \n student_name :%c\n father_name :%c\n mother_name :%c\n address: %c\n contact :%d\n total_marks %d\n percntage %d\n divison %s\n " ,Roll_number,student_name,fname ,mname ,addres ,contact ,total,percntage,division);
+    
+    
+   
+    
+    return 0;
+}
+ANS.

@@ -1,0 +1,202 @@
+#### five friends name 
+
+#include <stdio.h>
+
+int main()
+{
+    printf("aman\nvikash\ndivyang\nnitesh\najay");
+
+    return 0;
+}
+
+##=====================================================================
+five fruits name
+
+#include <stdio.h>
+
+int main()
+{
+    printf("mango\nbanana\norange\ngrapes\npapya");
+
+    return 0;
+}
+
+##=====================================================================
+five food name
+
+#include <stdio.h>
+
+int main()
+{
+    printf("mango\nbanana\norange\ngrapes\npapya");
+
+    return 0;
+}
+##=======================================================================
+print 86
+
+
+
+#include <stdio.h>
+
+int main()
+{
+    int num =86;
+    printf("%d" ,num);
+
+    return 0;
+}
+
+##======================================================================
+
+print -345.46
+
+#include <stdio.h>
+
+int main()
+{
+    float num = -345.46;
+    printf("%f" ,num);
+
+    return 0;
+}
+
+##======================================================================print a
+
+#include <stdio.h>
+
+int main()
+{
+    char num = 'a';
+    printf("%c" ,num);
+
+    return 0;
+}
+
+
+##===================================================================
+
+print 56+6 =62
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 56;
+    int b = 6;
+    
+    int sum = a+b;
+    printf("%d" ,sum);
+
+    return 0;
+}
+
+##==================================================================
+print 23-6 = 18
+
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 23;
+    int b = 5;
+    
+    int sub = a-b;
+    printf("%d" ,sub);
+
+    return 0;
+}
+
+##==================================================================
+
+print 24/2 =12
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 24;
+    int b = 2;
+    
+    int divide = a/b;
+    printf("%d" ,divide);
+
+    return 0;
+}
+
+##====================================================
+print -86
+      23
+      3.523
+      'o'
+
+
+#include <stdio.h>
+
+int main()
+{
+    int a = -86;
+    int b = 23;
+    float c= 3.523;
+    char d = 'o';
+    
+    int divide = a/b;
+    printf("%d\n%d\n%f\n%c" ,a ,b,c,d);
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
